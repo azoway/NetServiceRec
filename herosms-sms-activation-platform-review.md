@@ -137,6 +137,9 @@ Yes. Five discount tiers plus API access are designed for **wholesale and automa
 **Is it legal?**  
 SMS activation is widely used for privacy and legitimate testing. You must comply with each service’s ToS and local laws—no fraud, spam, or abuse.
 
+**What about searches like workbuddy接码 or CodeBuddy接码?**  
+These are common Chinese search phrases when users need a phone number for WorkBuddy or CodeBuddy signup. HeroSMS follows the same rent-a-number flow as other verifications; whether the code arrives and signup succeeds depends on the target service and number quality, not on any vendor-specific guarantee.
+
 ---
 
 ## Conclusion
