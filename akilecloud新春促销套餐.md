@@ -35,6 +35,6 @@ JPBase 为日本机房线路，主要面向日区流媒体观看、日区业务�
 
 ## 相关阅读
 
-- [AkileCloud 日本 VPS 推荐：IIJ 原生静态 IP、JPIIJ-Y-Lite 年付入门（流媒体/DNS 解锁友好）| 2026](https://obvps.com/posts/akilecloud日本iij原生静态ip-jpiij-y-lite推荐)
-- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
-- [2025年最新日本流媒体解锁VPS推荐 - 看Netflix/Disney+/ChatGPT首选](https://obvps.com/posts/日本流媒体解锁vps推荐)
+- [AkileCloud 日本 VPS 推荐：IIJ 原生静态 IP、JPIIJ-Y-Lite 年付入门（流媒体/DNS 解锁友好）| 2026](https://obvps.com/posts/akilecloud日本iij原生静态ip-jpiij-y-lite推荐/)
+- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming/)
+- [2025年最新日本流媒体解锁VPS推荐 - 看Netflix/Disney+/ChatGPT首选](https://obvps.com/posts/日本流媒体解锁vps推荐/)

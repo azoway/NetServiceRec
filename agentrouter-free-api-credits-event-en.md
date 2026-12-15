@@ -163,6 +163,6 @@ This article is based on AgentRouter public information and community announceme
 
 ## 相关阅读
 
-- [AgentRouter бесплатные API-кредиты: бонус $150 и пополнение квоты](https://obvps.com/posts/agentrouter-free-api-credits-event-ru)
-- [AgentRouter 免费 API 额度活动：邀请加码 $150 + 高频额度补给](https://obvps.com/posts/agentrouter-free-api-credits-event)
-- [Релей API моделей AkileCloud: GPT, Claude, DeepSeek и GLM](https://obvps.com/posts/大模型中转站推荐akilecloud-ru)
+- [AgentRouter бесплатные API-кредиты: бонус $150 и пополнение квоты](https://obvps.com/posts/agentrouter-free-api-credits-event-ru/)
+- [AgentRouter 免费 API 额度活动：邀请加码 $150 + 高频额度补给](https://obvps.com/posts/agentrouter-free-api-credits-event/)
+- [Релей API моделей AkileCloud: GPT, Claude, DeepSeek и GLM](https://obvps.com/posts/大模型中转站推荐akilecloud-ru/)

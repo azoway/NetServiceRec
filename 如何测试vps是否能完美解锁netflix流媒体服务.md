@@ -9,10 +9,10 @@
 
 ## 节点选择与验证提示
 
-Netflix 对机房 IP 段风控会不定期刷新，新机开通后建议逐点一两部买断剧实测。需要海外解锁节点可查看 [OLVPS 海外 VPS 介绍](https://obvps.com/posts/国人商家t667都市丽人olvps介绍)，更多测速与解锁笔记也可参考 [chodomatte.github.io](https://chodomatte.github.io/)。
+Netflix 对机房 IP 段风控会不定期刷新，新机开通后建议逐点一两部买断剧实测。需要海外解锁节点可查看 [OLVPS 海外 VPS 介绍](https://obvps.com/posts/国人商家t667都市丽人olvps介绍/)，更多测速与解锁笔记也可参考 [chodomatte.github.io](https://chodomatte.github.io/)。
 
 ## 相关阅读
 
-- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐)
-- [2025年最新日本流媒体解锁VPS推荐 - 看Netflix/Disney+/ChatGPT首选](https://obvps.com/posts/日本流媒体解锁vps推荐)
-- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码)
+- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐/)
+- [2025年最新日本流媒体解锁VPS推荐 - 看Netflix/Disney+/ChatGPT首选](https://obvps.com/posts/日本流媒体解锁vps推荐/)
+- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码/)

@@ -48,6 +48,6 @@ A: 登录 Windscribe 桌面/手机客户端主界面或官网账户后台，即�
 
 ## 相关阅读
 
-- [免费的Windscribe帐户每月使用20GB](https://obvps.com/posts/20gb每月永久免费计划windscribe)
-- [免费的DNS流媒体解锁服务](https://obvps.com/posts/免费的dns流媒体解锁服务)
-- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码)
+- [免费的Windscribe帐户每月使用20GB](https://obvps.com/posts/20gb每月永久免费计划windscribe/)
+- [免费的DNS流媒体解锁服务](https://obvps.com/posts/免费的dns流媒体解锁服务/)
+- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码/)

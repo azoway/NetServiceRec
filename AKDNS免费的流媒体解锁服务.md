@@ -84,6 +84,6 @@ AKDNS 采用白名单机制管理接入权限，使用前需要先注册账号�
 
 ## 相关阅读
 
-- [AKDNS - Free Global Streaming Media Unblock DNS Service](https://obvps.com/posts/akdns-free-streaming-media-unblock-service)
-- [流媒体解锁服务之Emby体验推荐 - UHD Service超高清影音媒体库](https://obvps.com/posts/流媒体解锁服务之emby体验推荐)
-- [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务)
+- [AKDNS - Free Global Streaming Media Unblock DNS Service](https://obvps.com/posts/akdns-free-streaming-media-unblock-service/)
+- [流媒体解锁服务之Emby体验推荐 - UHD Service超高清影音媒体库](https://obvps.com/posts/流媒体解锁服务之emby体验推荐/)
+- [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务/)

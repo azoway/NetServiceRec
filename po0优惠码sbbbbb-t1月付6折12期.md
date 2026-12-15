@@ -2,7 +2,7 @@
 
 PO0（PortChannel Zero）这轮月付促销，优惠码 `sbbbbb` 打 6 折，只覆盖三款腾讯云 T1 套餐：香港 T1 MICRO、香港 T1 NANO、美国 T1 NANO。折后月价约为 ¥36、¥55.19、¥59.39（对应标价 ¥59.99、¥91.99、¥98.99），连续 12 个账单周期；第 13 期起以控制台结算与官方规则为准。
 
-适合月付试水、流量在 300G–500G 单向档的 T1 用户。要广州/华东 BGP 或年付锁价，可看站内 [PO0 双十一年付 1288 元活动](https://obvps.com/posts/po0双十一1288年付特惠) 与 [PO0 平台选购建议](https://obvps.com/posts/po0-vps平台介绍与选购建议)。关注 **IX**、**CCN** 内网传输方案的读者，也可结合下文的线路选型说明比较。
+适合月付试水、流量在 300G–500G 单向档的 T1 用户。要广州/华东 BGP 或年付锁价，可看站内 [PO0 双十一年付 1288 元活动](https://obvps.com/posts/po0双十一1288年付特惠/) 与 [PO0 平台选购建议](https://obvps.com/posts/po0-vps平台介绍与选购建议/)。关注 **IX**、**CCN** 内网传输方案的读者，也可结合下文的线路选型说明比较。
 
 ## 活动套餐对比
 
@@ -32,7 +32,7 @@ PO0（PortChannel Zero）这轮月付促销，优惠码 `sbbbbb` 打 6 折，只
 
 ## 买前提示与线路选型说明
 
-据站内 [PO0 平台选购建议](https://obvps.com/posts/po0-vps平台介绍与选购建议)，**T1 香港**与**T1 美国**属于腾讯云 T1 产品线，商品页写明**国际优化链路**、**不包含国内优化**。如果目标是搭建**极致稳定线路**，还需结合接入、路由和实际测试判断；**CCN** 内网传输及 **IX** 相关方案可参看 [2026 腾讯云 CCN 内网线路推荐](https://obvps.com/posts/极致线路推荐po0)、[AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide)，具体接入条件以各产品说明为准。
+据站内 [PO0 平台选购建议](https://obvps.com/posts/po0-vps平台介绍与选购建议/)，**T1 香港**与**T1 美国**属于腾讯云 T1 产品线，商品页写明**国际优化链路**、**不包含国内优化**。如果目标是搭建**极致稳定线路**，还需结合接入、路由和实际测试判断；**CCN** 内网传输及 **IX** 相关方案可参看 [2026 腾讯云 CCN 内网线路推荐](https://obvps.com/posts/极致线路推荐po0/)、[AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/)，具体接入条件以各产品说明为准。
 
 ## 三款怎么选
 
@@ -64,8 +64,8 @@ PO0（PortChannel Zero）这轮月付促销，优惠码 `sbbbbb` 打 6 折，只
 
 ## 延伸阅读
 
-- [PO0 是什么平台？PortChannel Zero VPS 产品线、限制与选购建议（2026）](https://obvps.com/posts/po0-vps平台介绍与选购建议)
-- [2026 腾讯云 CCN 内网线路推荐：新增地区与套餐价格总表（持续更新）](https://obvps.com/posts/极致线路推荐po0)
-- [AKCDN SH-HK 沪港 IX CCN 专线实测：免前置机，10 元起可用（5 元小包仍不可用）](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide)
+- [PO0 是什么平台？PortChannel Zero VPS 产品线、限制与选购建议（2026）](https://obvps.com/posts/po0-vps平台介绍与选购建议/)
+- [2026 腾讯云 CCN 内网线路推荐：新增地区与套餐价格总表（持续更新）](https://obvps.com/posts/极致线路推荐po0/)
+- [AKCDN SH-HK 沪港 IX CCN 专线实测：免前置机，10 元起可用（5 元小包仍不可用）](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/)
 
 > 活动说明整理于 2026-11-16。下单链接可能未直达指定套餐，请以套餐名称与结算页为准。价格、库存、套餐和限制条件可能随时变动，请以官网实时页面为准。

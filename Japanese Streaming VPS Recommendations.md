@@ -67,6 +67,6 @@ No. JPHyper uses international BGP transit (GSL, PCCW, COGENT, EIE, JPNAP). If d
 
 ## Related Reading
 
-- [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务)
-- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码)
-- [手机验证码chatgpt注册接码](https://obvps.com/posts/手机验证码chatgp注册接码)
+- [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务/)
+- [vps配置cloudflare warp wireguard 解锁 netflix 解除 google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码/)
+- [手机验证码chatgpt注册接码](https://obvps.com/posts/手机验证码chatgp注册接码/)

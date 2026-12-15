@@ -10,6 +10,6 @@
 
 ## 相关阅读
 
-- [Windscribe 免费账户获取终身每月 20GB 流量指南](https://obvps.com/posts/windscribe-free-account)
-- [VPS 配置 Cloudflare WARP WireGuard 解锁 Netflix 与解除 Google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码)
-- [AKDNS 免费的流媒体解锁服务](https://obvps.com/posts/akdns免费的流媒体解锁服务)
+- [Windscribe 免费账户获取终身每月 20GB 流量指南](https://obvps.com/posts/windscribe-free-account/)
+- [VPS 配置 Cloudflare WARP WireGuard 解锁 Netflix 与解除 Google 验证码](https://obvps.com/posts/vps配置cloudflare-warp-wireguard-解锁-netflix-解除-google-验证码/)
+- [AKDNS 免费的流媒体解锁服务](https://obvps.com/posts/akdns免费的流媒体解锁服务/)

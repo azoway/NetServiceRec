@@ -164,6 +164,6 @@ SMS-активация используется для приватности и
 
 ## 相关阅读
 
-- [HeroSMS Review 2026: AI SMS Verification, AI Registration & SMS-Activate Code](https://obvps.com/posts/herosms-sms-activation-platform-review)
-- [HeroSMS 接码平台：AI接码与 AI注册完整指南（2026）](https://obvps.com/posts/herosms接码平台推荐)
-- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐)
+- [HeroSMS Review 2026: AI SMS Verification, AI Registration & SMS-Activate Code](https://obvps.com/posts/herosms-sms-activation-platform-review/)
+- [HeroSMS 接码平台：AI接码与 AI注册完整指南（2026）](https://obvps.com/posts/herosms接码平台推荐/)
+- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐/)

@@ -16,11 +16,11 @@ ACCK Cloud（下单域名 acck.io）在两周年庆典上架了三款两周年�
 
 三款套餐的商品页卖点指向完全不同的网络取向，实际路由和解锁表现仍取决于开通后分到的 IP 段。
 
-香港 **NHKStd-One** 定位为 NHK 标准国际网络，官方标注提供 DNS 解锁流媒体与 AI，移动直连尽力而为，不含电信和联通方向的回国优化。想提前了解 NHK 线在三网下的真实路由分布，可参考站内 [acck.io 香港 NHKStd-One 特价机梳理](https://obvps.com/posts/acck-io香港vps-nhkstd-one特价100台推荐)。
+香港 **NHKStd-One** 定位为 NHK 标准国际网络，官方标注提供 DNS 解锁流媒体与 AI，移动直连尽力而为，不含电信和联通方向的回国优化。想提前了解 NHK 线在三网下的真实路由分布，可参考站内 [acck.io 香港 NHKStd-One 特价机梳理](https://obvps.com/posts/acck-io香港vps-nhkstd-one特价100台推荐/)。
 
-日本 **JPSB-Mini** 上游列出 Cogent、PCCW、Lumen、Softbank、NTT、TATA、BBIX 等多运营商互联并带 DNS 解锁流媒体，主打国际互访面广；常规月付档与不限量档的完整对比见 [acck.io 日本 JPSB 选购整理](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐)。
+日本 **JPSB-Mini** 上游列出 Cogent、PCCW、Lumen、Softbank、NTT、TATA、BBIX 等多运营商互联并带 DNS 解锁流媒体，主打国际互访面广；常规月付档与不限量档的完整对比见 [acck.io 日本 JPSB 选购整理](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐/)。
 
-美国 **LAX4837-MINI** 标注三网 4837 优化线路、原生 IP、AMD EPYC 7K62 处理器与 DNS 解锁流媒体，也是三款里唯一包含大陆三网回程优化标注的机型，但 **IPv6 为 0 个**，需要双栈环境请直接换港日档；常规产品线差异见 [LAX4837 标准档与双 ISP 静态 IP 整理](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐)。
+美国 **LAX4837-MINI** 标注三网 4837 优化线路、原生 IP、AMD EPYC 7K62 处理器与 DNS 解锁流媒体，也是三款里唯一包含大陆三网回程优化标注的机型，但 **IPv6 为 0 个**，需要双栈环境请直接换港日档；常规产品线差异见 [LAX4837 标准档与双 ISP 静态 IP 整理](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐/)。
 
 ## 差价账与选购建议
 
@@ -34,7 +34,7 @@ ACCK Cloud（下单域名 acck.io）在两周年庆典上架了三款两周年�
 
 ## 下单前后检查项
 
-活动限定款售完即止，商店选不到对应 planId 就代表当前批次已空。全系内存均为 1 GB，只适合跑单进程代理、探针或轻量脚本，香港与日本 5 GB 盘装完系统后务必先用 `df -h` 看一眼剩余空间。至于商家写的「提供 DNS 解锁」，具体支持哪些流媒体或 AI 平台随风控波动很大，机器开通后建议第一时间跑一遍 [VPS 常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合) 摸清延迟、回程路由和解锁状态，留作后续是否续费的依据。
+活动限定款售完即止，商店选不到对应 planId 就代表当前批次已空。全系内存均为 1 GB，只适合跑单进程代理、探针或轻量脚本，香港与日本 5 GB 盘装完系统后务必先用 `df -h` 看一眼剩余空间。至于商家写的「提供 DNS 解锁」，具体支持哪些流媒体或 AI 平台随风控波动很大，机器开通后建议第一时间跑一遍 [VPS 常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/) 摸清延迟、回程路由和解锁状态，留作后续是否续费的依据。
 
 ## 常见问题
 
@@ -56,8 +56,8 @@ ACCK Cloud（下单域名 acck.io）在两周年庆典上架了三款两周年�
 
 ## 相关阅读
 
-- [acck.io 香港 NHKStd-One 特价 100 台](https://obvps.com/posts/acck-io香港vps-nhkstd-one特价100台推荐)
-- [acck.io 日本 JPSB 多运营商互联](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐)
-- [acck.io 洛杉矶 LAX4837 与双 ISP 静态 IP](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐)
+- [acck.io 香港 NHKStd-One 特价 100 台](https://obvps.com/posts/acck-io香港vps-nhkstd-one特价100台推荐/)
+- [acck.io 日本 JPSB 多运营商互联](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐/)
+- [acck.io 洛杉矶 LAX4837 与双 ISP 静态 IP](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐/)
 
 > 本文基于 2026-11-27 的官网公开页面整理。价格、库存、套餐和限制条件可能随时变动，请以官网实时页面为准。

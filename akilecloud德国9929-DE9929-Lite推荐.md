@@ -57,7 +57,7 @@ AkileCloud 新上了德国 9929 线路套餐 DE9929-Lite，月付 **¥19.90** �
 3. 确认月付仍为 ¥19.90，以及 500G 流量、300M 带宽、重置流量 ¥15.00 和 IPv4/IPv6 数量是否一致。
 4. 付款前看清服务条款、允许用途和售后规则，开通后先测晚高峰网络和磁盘占用，再部署长期服务。
 
-如果你还在看 AkileCloud 其他地区，可以顺带对照站内的 [AkileCloud 荷兰阿姆斯特丹 NL-Lite](https://obvps.com/posts/akilecloud荷兰阿姆斯特丹nl-lite-vps上新)，以及德国方向旧文 [德国无限流量 VPS 推荐](https://obvps.com/posts/德国无限流量vps推荐)、[德国 BGP 服务器 VPS 推荐](https://obvps.com/posts/德国bgp服务器vps推荐)。同类低价 9929 入门款也可参考 [acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)，方便比较美西和德国的定位差异。
+如果你还在看 AkileCloud 其他地区，可以顺带对照站内的 [AkileCloud 荷兰阿姆斯特丹 NL-Lite](https://obvps.com/posts/akilecloud荷兰阿姆斯特丹nl-lite-vps上新/)，以及德国方向旧文 [德国无限流量 VPS 推荐](https://obvps.com/posts/德国无限流量vps推荐/)、[德国 BGP 服务器 VPS 推荐](https://obvps.com/posts/德国bgp服务器vps推荐/)。同类低价 9929 入门款也可参考 [acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)，方便比较美西和德国的定位差异。
 
 ## FAQ
 

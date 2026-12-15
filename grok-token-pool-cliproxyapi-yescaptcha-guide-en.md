@@ -240,6 +240,6 @@ This article is based on public GitHub README material and YesCaptcha pricing no
 
 ## 相关阅读
 
-- [Grok Token 号池怎么搭：CLIProxyAPI、grok-build-auth 和 YesCaptcha 的一条实用链路](https://obvps.com/posts/grok-token-pool-cliproxyapi-yescaptcha-guide)
-- [NVIDIA Build API Key 批量注册与管理：nvidia-register + YesCaptcha + somanyapikeys](https://obvps.com/posts/nvidia-build-apikey-register-somanyapikeys-yescaptcha)
-- [YesCaptcha 验证码识别平台：任务类型、真实成本和接入步骤](https://obvps.com/posts/yescaptcha-captcha-solver-price-guide)
+- [Grok Token 号池怎么搭：CLIProxyAPI、grok-build-auth 和 YesCaptcha 的一条实用链路](https://obvps.com/posts/grok-token-pool-cliproxyapi-yescaptcha-guide/)
+- [NVIDIA Build API Key 批量注册与管理：nvidia-register + YesCaptcha + somanyapikeys](https://obvps.com/posts/nvidia-build-apikey-register-somanyapikeys-yescaptcha/)
+- [YesCaptcha 验证码识别平台：任务类型、真实成本和接入步骤](https://obvps.com/posts/yescaptcha-captcha-solver-price-guide/)

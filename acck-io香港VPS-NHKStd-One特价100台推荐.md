@@ -118,10 +118,10 @@ acck.io 的套餐按流量型口径计算，具体统计方式建议下单页确
 
 ## 相关阅读
 
-- [acck.io 香港 NHK 与 HKCM 线路对比](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐)
-- [acck.io 日本 JPSB 推荐](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐)
-- [acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
-- [acck.io 台湾 TWLite 系列](https://obvps.com/posts/acck-io台湾vps-twlite系列推荐)
+- [acck.io 香港 NHK 与 HKCM 线路对比](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐/)
+- [acck.io 日本 JPSB 推荐](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐/)
+- [acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)
+- [acck.io 台湾 TWLite 系列](https://obvps.com/posts/acck-io台湾vps-twlite系列推荐/)
 
 ## 选购说明
 

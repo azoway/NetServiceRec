@@ -55,5 +55,5 @@ Successfully tested and deployed DeepSeek r1 7b model locally on MAC M3, achievi
 
 ## 相关阅读
 
-- [deepseek注册使用和本地跑deepseek模型r1](https://obvps.com/posts/deepseek注册使用和本地跑deepseek模型r1)
-- [HeroSMS Review 2026: AI SMS Verification, AI Registration & SMS-Activate Code](https://obvps.com/posts/herosms-sms-activation-platform-review)
+- [deepseek注册使用和本地跑deepseek模型r1](https://obvps.com/posts/deepseek注册使用和本地跑deepseek模型r1/)
+- [HeroSMS Review 2026: AI SMS Verification, AI Registration & SMS-Activate Code](https://obvps.com/posts/herosms-sms-activation-platform-review/)

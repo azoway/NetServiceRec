@@ -31,7 +31,7 @@ AkileCloud 上线了越南胡志明 VNPT 线路入门款 VNPT-NAT-Starter，年�
 
 硬件底子同样卡在工具机定位：512M 内存配 5G 硬盘，装完精简版 Debian 后剩余空间也就两三 GB，塞不下数据库或者多容器 Docker 环境。500G 月流量应付个人日常访问绰绰有余，跑长期大流量视频中转很快见底。
 
-随附的 1 个独立动态 IPv6 能直接用于双栈连通测试和纯 IPv6 入站访问，不过地址会随租期变动，如果涉及防火墙白名单或者 DNS 域名解析，得提前配好自动更新脚本；若装完系统遇到 IPv6 不通，可对照 [解决 KVM 构架的 NAT 型 VPS 在 Debian 系统下 IPv6 连接问题](https://obvps.com/posts/解决kvm构架的nat型vps在debian系统下ipv6连接问题) 排查网卡与路由配置。
+随附的 1 个独立动态 IPv6 能直接用于双栈连通测试和纯 IPv6 入站访问，不过地址会随租期变动，如果涉及防火墙白名单或者 DNS 域名解析，得提前配好自动更新脚本；若装完系统遇到 IPv6 不通，可对照 [解决 KVM 构架的 NAT 型 VPS 在 Debian 系统下 IPv6 连接问题](https://obvps.com/posts/解决kvm构架的nat型vps在debian系统下ipv6连接问题/) 排查网卡与路由配置。
 
 ## 越南原生流媒体解锁怎么看
 
@@ -47,7 +47,7 @@ AkileCloud 上线了越南胡志明 VNPT 线路入门款 VNPT-NAT-Starter，年�
 2. 核对页面实时库存、年付价格及 NAT 端口映射说明。
 3. 开通后先调通 SSH 映射端口，测完本地延迟、回程路由和目标平台解锁表现，再把常驻脚本放上去。
 
-想对比其他低价东南亚 NAT 机型与轻量转发搭法，可参考 [TierHive NAT VPS 推荐与 Alpine + GOST 搭建](https://obvps.com/posts/tierhive-vps推荐与alpine-gost搭建)；若还持有 AkileCloud 其他独立 IP 机器，也能顺带看下 [AkileCloud SOCKS5 代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐)（注意该免费 SOCKS5 福利不含 NAT 机型）。
+想对比其他低价东南亚 NAT 机型与轻量转发搭法，可参考 [TierHive NAT VPS 推荐与 Alpine + GOST 搭建](https://obvps.com/posts/tierhive-vps推荐与alpine-gost搭建/)；若还持有 AkileCloud 其他独立 IP 机器，也能顺带看下 [AkileCloud SOCKS5 代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐/)（注意该免费 SOCKS5 福利不含 NAT 机型）。
 
 ## FAQ
 

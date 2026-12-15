@@ -90,10 +90,10 @@ po0.com 对外品牌是 PortChannel Zero，官网主打“个人也能用得起�
 
 冲着腾讯云内网互联、前后端配合、`nftables` 转发或者促销折扣来的，可以结合站内这几篇整理一起看：
 
-- [极致线路推荐 po0](https://obvps.com/posts/极致线路推荐po0)
-- [PO0 优惠码 sbbbbb：T1 月付 6 折连续 12 期](https://obvps.com/posts/po0优惠码sbbbbb-t1月付6折12期)
-- [PO0 双十一年付特惠 1288 元：腾讯云广州/华东 300Mbps](https://obvps.com/posts/po0双十一1288年付特惠)
-- [PO0 与 RFC 黑五特惠：广州华东年付 1127 元](https://obvps.com/posts/po0与rfc黑五特惠)
+- [极致线路推荐 po0](https://obvps.com/posts/极致线路推荐po0/)
+- [PO0 优惠码 sbbbbb：T1 月付 6 折连续 12 期](https://obvps.com/posts/po0优惠码sbbbbb-t1月付6折12期/)
+- [PO0 双十一年付特惠 1288 元：腾讯云广州/华东 300Mbps](https://obvps.com/posts/po0双十一1288年付特惠/)
+- [PO0 与 RFC 黑五特惠：广州华东年付 1127 元](https://obvps.com/posts/po0与rfc黑五特惠/)
 
 ## 常见问题 FAQ
 

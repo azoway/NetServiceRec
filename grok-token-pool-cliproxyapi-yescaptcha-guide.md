@@ -245,6 +245,6 @@ YesCaptcha 注册入口：
 
 ## 相关阅读
 
-- [Building a Grok token pool with CLIProxyAPI, grok-build-auth and YesCaptcha](https://obvps.com/posts/grok-token-pool-cliproxyapi-yescaptcha-guide-en)
-- [NVIDIA Build API Key 批量注册与管理：nvidia-register + YesCaptcha + somanyapikeys](https://obvps.com/posts/nvidia-build-apikey-register-somanyapikeys-yescaptcha)
-- [YesCaptcha 验证码识别平台：任务类型、真实成本和接入步骤](https://obvps.com/posts/yescaptcha-captcha-solver-price-guide)
+- [Building a Grok token pool with CLIProxyAPI, grok-build-auth and YesCaptcha](https://obvps.com/posts/grok-token-pool-cliproxyapi-yescaptcha-guide-en/)
+- [NVIDIA Build API Key 批量注册与管理：nvidia-register + YesCaptcha + somanyapikeys](https://obvps.com/posts/nvidia-build-apikey-register-somanyapikeys-yescaptcha/)
+- [YesCaptcha 验证码识别平台：任务类型、真实成本和接入步骤](https://obvps.com/posts/yescaptcha-captcha-solver-price-guide/)

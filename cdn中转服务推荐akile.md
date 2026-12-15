@@ -68,7 +68,7 @@ AKCDN 最常见的接法，是放在「本地用户」和「后端 VPS」之间�
   -> 后端 VPS / 业务服务器
 ```
 
-这样入口节点更靠近国内或本地网络，后端则保留原有的日本、新加坡、香港或美国 VPS 出口。如果想自备国内前置机搭「组合架构」串联 AKCDN IX 节点与亚太落地机，具体架构可对照 [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路)；新手建议先把 AKCDN 单层转发跑通，再考虑是否叠加前置机与 nftables/GOST 方案。
+这样入口节点更靠近国内或本地网络，后端则保留原有的日本、新加坡、香港或美国 VPS 出口。如果想自备国内前置机搭「组合架构」串联 AKCDN IX 节点与亚太落地机，具体架构可对照 [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路/)；新手建议先把 AKCDN 单层转发跑通，再考虑是否叠加前置机与 nftables/GOST 方案。
 
 ## 使用前要注意的几个坑
 
@@ -76,7 +76,7 @@ AKCDN 最常见的接法，是放在「本地用户」和「后端 VPS」之间�
 
 规则条数也要提前规划好：5 元档最多 10 条，10 元和 20 元档最多 20 条，50 元档最多 30 条；视频、大文件拉取或多人共用时流量掉得很快，记得常去面板盯余量。
 
-此外，部分专线入口开启了来源白名单，每个监听端口只认单个客户端公网 IPv4（`/32`），家宽重拨换 IP 后转发会暂停。除了进控制台手改，也可以用社区项目 [akcdn_auto](https://github.com/azoway/akcdn_auto) 配合官方开放 API，在自备 VPS 上通过「敲门」把当前公网 IP 自动更新进已有规则的 `entry-whitelist`（项目不负责新建规则，用法见仓库 README）。沪港免前置方案的实测细节见 [AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide)。
+此外，部分专线入口开启了来源白名单，每个监听端口只认单个客户端公网 IPv4（`/32`），家宽重拨换 IP 后转发会暂停。除了进控制台手改，也可以用社区项目 [akcdn_auto](https://github.com/azoway/akcdn_auto) 配合官方开放 API，在自备 VPS 上通过「敲门」把当前公网 IP 自动更新进已有规则的 `entry-whitelist`（项目不负责新建规则，用法见仓库 README）。沪港免前置方案的实测细节见 [AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/)。
 
 ## 购买与使用步骤
 
@@ -112,7 +112,7 @@ AKCDN 最常见的接法，是放在「本地用户」和「后端 VPS」之间�
 
 ## 相关阅读
 
-- [AKCDN SH-HK 沪港 IX CCN 专线实测：免前置机，10 元起可用（5 元小包仍不可用）](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide)
-- [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路)
-- [AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐](https://obvps.com/posts/akilecloud新春促销套餐)
-- [AkileCloud 日本 VPS 推荐：IIJ 原生静态 IP、JPIIJ-Y-Lite 年付入门（流媒体/DNS 解锁友好）| 2026](https://obvps.com/posts/akilecloud日本iij原生静态ip-jpiij-y-lite推荐)
+- [AKCDN SH-HK 沪港 IX CCN 专线实测：免前置机，10 元起可用（5 元小包仍不可用）](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/)
+- [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路/)
+- [AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐](https://obvps.com/posts/akilecloud新春促销套餐/)
+- [AkileCloud 日本 VPS 推荐：IIJ 原生静态 IP、JPIIJ-Y-Lite 年付入门（流媒体/DNS 解锁友好）| 2026](https://obvps.com/posts/akilecloud日本iij原生静态ip-jpiij-y-lite推荐/)

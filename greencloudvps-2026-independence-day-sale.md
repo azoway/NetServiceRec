@@ -53,7 +53,7 @@ GreenCloudVPS 放出了 Holiday Sale 2026 独立日活动页，核心上架两�
 
 跑常规建站、Docker 服务或监控面板，优先挑 `$74/3 年` 这组：访客在北美看芝加哥 IL2、犹他 UT 或纽约 NYC2，访客在欧洲选英国 UK 或法兰克福 DE。确有大容量备份刚需再上 `$168/3 年` 的 Storage 组，在东京 IIJ 的亚太物理距离与美国节点的双倍 8TB 流量之间按业务取舍。
 
-入手前务必分清产品线定位。GreenCloudVPS 面向中国大陆优化的机器单独归在 CN Premium Optimized 系列，如果你的核心诉求是大陆三网晚高峰直连，建议直接对比站内 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐) 与 [绿云新加坡 CN Premium Optimized Mini 补货推荐](https://obvps.com/posts/绿云新加坡cn-premium-optimized-mini补货推荐)；如果觉得三年付账单太长、想蹲年付 $22 入门数字机，也可参考 [绿云 GreenCloudVPS 13 周年庆活动整理](https://obvps.com/posts/greencloudvps-13th-birthday-sale-2026)。
+入手前务必分清产品线定位。GreenCloudVPS 面向中国大陆优化的机器单独归在 CN Premium Optimized 系列，如果你的核心诉求是大陆三网晚高峰直连，建议直接对比站内 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐/) 与 [绿云新加坡 CN Premium Optimized Mini 补货推荐](https://obvps.com/posts/绿云新加坡cn-premium-optimized-mini补货推荐/)；如果觉得三年付账单太长、想蹲年付 $22 入门数字机，也可参考 [绿云 GreenCloudVPS 13 周年庆活动整理](https://obvps.com/posts/greencloudvps-13th-birthday-sale-2026/)。
 
 ## 下单检查步骤
 
@@ -80,6 +80,6 @@ GreenCloudVPS 放出了 Holiday Sale 2026 独立日活动页，核心上架两�
 
 ### 这次活动适合中国大陆直连访问吗？
 
-活动机型属于普通国际线路或存储线，并非 CN Premium Optimized 系列。主要面向大陆访客时建议优先看 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐)，或者准备前置中转。
+活动机型属于普通国际线路或存储线，并非 CN Premium Optimized 系列。主要面向大陆访客时建议优先看 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐/)，或者准备前置中转。
 
 > 本文基于 2026-07-03 GreenCloudVPS 官方活动页整理。活动价格、库存、配置、机房和购买规则可能随时变化，请以官网实时页面为准。

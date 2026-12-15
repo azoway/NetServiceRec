@@ -101,5 +101,5 @@ Package Details:
 
 ## 相关阅读
 
-- [2025稳定高速网络加速器推荐 | Network Accelerator Guide 2025](https://obvps.com/posts/小飞机场梯子节点推荐)
-- [流媒体解锁服务之Emby体验推荐 - UHD Service超高清影音媒体库](https://obvps.com/posts/流媒体解锁服务之emby体验推荐)
+- [2025稳定高速网络加速器推荐 | Network Accelerator Guide 2025](https://obvps.com/posts/小飞机场梯子节点推荐/)
+- [流媒体解锁服务之Emby体验推荐 - UHD Service超高清影音媒体库](https://obvps.com/posts/流媒体解锁服务之emby体验推荐/)

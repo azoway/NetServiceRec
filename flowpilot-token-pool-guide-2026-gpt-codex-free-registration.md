@@ -263,4 +263,4 @@ This article is based on public FlowPilot README, official tutorial index and Gi
 
 ## 相关阅读
 
-- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot)
+- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot/)

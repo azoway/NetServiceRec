@@ -54,5 +54,5 @@ deepseek 注册使用和本地跑 deepseek 模型 r1 分两部分：一是在 De
 
 ## 相关阅读
 
-- [DeepSeek Registration and Local Model Deployment Guide](https://obvps.com/posts/deepseek-registration-and-local-deployment-r1)
-- [中国接码平台推荐：白鲸，海外华人专用的短信验证码平台](https://obvps.com/posts/中国接码平台推荐白鲸)
+- [DeepSeek Registration and Local Model Deployment Guide](https://obvps.com/posts/deepseek-registration-and-local-deployment-r1/)
+- [中国接码平台推荐：白鲸，海外华人专用的短信验证码平台](https://obvps.com/posts/中国接码平台推荐白鲸/)

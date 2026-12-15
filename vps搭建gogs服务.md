@@ -40,7 +40,7 @@ git clone git@ex.com:username/examples.git
 
 ## 相关阅读
 
-- [vps使用gist上传代码](https://obvps.com/posts/vps使用gist上传代码)
-- [VPS搭建聚合图床程序收集和推荐](https://obvps.com/posts/vps搭建聚合图床程序收集和推荐)
-- [VPS搭建OneDrive网盘程序推荐](https://obvps.com/posts/vps搭建onedrive网盘程序推荐)
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
+- [vps使用gist上传代码](https://obvps.com/posts/vps使用gist上传代码/)
+- [VPS搭建聚合图床程序收集和推荐](https://obvps.com/posts/vps搭建聚合图床程序收集和推荐/)
+- [VPS搭建OneDrive网盘程序推荐](https://obvps.com/posts/vps搭建onedrive网盘程序推荐/)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)

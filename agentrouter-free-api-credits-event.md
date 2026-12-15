@@ -163,6 +163,6 @@ AgentRouter 的卖点不是单一模型，而是把 30 多个模型聚合到一�
 
 ## 相关阅读
 
-- [AgentRouter Free API Credits: $150 Referral Boost + Quota Refill](https://obvps.com/posts/agentrouter-free-api-credits-event-en)
-- [AgentRouter бесплатные API-кредиты: бонус $150 и пополнение квоты](https://obvps.com/posts/agentrouter-free-api-credits-event-ru)
-- [local.ai：独立本地 AI 基准测试平台 + 推荐活动赢 DGX Spark 和 Mac Mini](https://obvps.com/posts/local-ai-benchmark-referral-dgx-spark-mac-mini)
+- [AgentRouter Free API Credits: $150 Referral Boost + Quota Refill](https://obvps.com/posts/agentrouter-free-api-credits-event-en/)
+- [AgentRouter бесплатные API-кредиты: бонус $150 и пополнение квоты](https://obvps.com/posts/agentrouter-free-api-credits-event-ru/)
+- [local.ai：独立本地 AI 基准测试平台 + 推荐活动赢 DGX Spark 和 Mac Mini](https://obvps.com/posts/local-ai-benchmark-referral-dgx-spark-mac-mini/)

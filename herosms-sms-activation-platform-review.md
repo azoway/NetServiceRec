@@ -163,6 +163,6 @@ Pricing, inventory, and policies may change without notice. Confirm details on t
 
 ## 相关阅读
 
-- [HeroSMS обзор: приём SMS для OpenAI, ChatGPT и AI-сервисов](https://obvps.com/posts/herosms-sms)
-- [HeroSMS 接码平台：AI接码与 AI注册完整指南（2026）](https://obvps.com/posts/herosms接码平台推荐)
-- [2025年最新中国付费短信接码平台推荐 | SMS Activation Platform Guide 2025](https://obvps.com/posts/中国付费接码平台推荐一recommended-paid-sms-activation-platforms-in-china)
+- [HeroSMS обзор: приём SMS для OpenAI, ChatGPT и AI-сервисов](https://obvps.com/posts/herosms-sms/)
+- [HeroSMS 接码平台：AI接码与 AI注册完整指南（2026）](https://obvps.com/posts/herosms接码平台推荐/)
+- [2025年最新中国付费短信接码平台推荐 | SMS Activation Platform Guide 2025](https://obvps.com/posts/中国付费接码平台推荐一recommended-paid-sms-activation-platforms-in-china/)

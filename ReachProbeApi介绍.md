@@ -217,6 +217,6 @@ export PROBE_TIME_BUDGET_SEC=8
 
 ReachProbeApi 把「域名/IP + 端口 → TCP 是否可达」封装成可配置的 HTTP 接口，源码、完整参数与后续更新见官方仓库 README：[ReachProbeApi on GitHub](https://github.com/azoway/ReachProbeApi)。
 
-- [VPS 常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合)
-- [VPS 速度慢、线路差怎么办？从本机优化到 AKCDN IX/CCN 专线](https://obvps.com/posts/vps速度慢线路差怎么办如何提升)
-- [使用 nftables 配置 VPS 仅允许 Cloudflare IP 访问 Web 端口](https://obvps.com/posts/vps服务器配置nftables仅允许cloudflare的ip访问web端口)
+- [VPS 常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/)
+- [VPS 速度慢、线路差怎么办？从本机优化到 AKCDN IX/CCN 专线](https://obvps.com/posts/vps速度慢线路差怎么办如何提升/)
+- [使用 nftables 配置 VPS 仅允许 Cloudflare IP 访问 Web 端口](https://obvps.com/posts/vps服务器配置nftables仅允许cloudflare的ip访问web端口/)

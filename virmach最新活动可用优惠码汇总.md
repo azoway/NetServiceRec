@@ -46,6 +46,6 @@ Virmach 成立于 2014 年，产品线涵盖 KVM 架构 VPS、OpenVZ 架构 VPS�
 
 ## 相关阅读
 
-- [Complete Guide to Virmach VPS Coupon Codes March 2025 Update](https://obvps.com/posts/virmach-coupon-codes-and-deals)
-- [virmach最新活动可用优惠码汇总-持续更新](https://obvps.com/posts/virmachcodes)
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
+- [Complete Guide to Virmach VPS Coupon Codes March 2025 Update](https://obvps.com/posts/virmach-coupon-codes-and-deals/)
+- [virmach最新活动可用优惠码汇总-持续更新](https://obvps.com/posts/virmachcodes/)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)

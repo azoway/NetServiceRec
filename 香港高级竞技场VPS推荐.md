@@ -80,6 +80,6 @@ AkileCloud 香港高级竞技场 VPS 运行在 10G 口母鸡上，月流量不�
 
 ## 相关阅读
 
-- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐)
-- [2025香港原生IP VPS推荐指南 | Hong Kong VPS Guide 2025](https://obvps.com/posts/香港原生ipvps推荐大陆直连电信联通cug移动cmi双程优化完美解锁流媒体)
-- [acck.io 香港 VPS 推荐：NHK 国际互联与 HKCM 回国优化（CMI/4837/CN2）怎么选 | 2026](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐)
+- [2024最新香港VPS推荐 - 最佳流媒体解锁服务器(Netflix/Disney+/ChatGPT)](https://obvps.com/posts/香港流媒体解锁vps推荐/)
+- [2025香港原生IP VPS推荐指南 | Hong Kong VPS Guide 2025](https://obvps.com/posts/香港原生ipvps推荐大陆直连电信联通cug移动cmi双程优化完美解锁流媒体/)
+- [acck.io 香港 VPS 推荐：NHK 国际互联与 HKCM 回国优化（CMI/4837/CN2）怎么选 | 2026](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐/)

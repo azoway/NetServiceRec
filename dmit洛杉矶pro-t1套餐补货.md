@@ -12,7 +12,7 @@ Pro 适合大陆访客占比高、晚高峰也要稳的站点和自用节点；T
 
 从 DMIT 公开状态页 [does.dmit.fail](https://does.dmit.fail) 也能直观看到两条线上游的差别：LAX Pro 监控列有电信 CN2 GIA 出入站、联通精品网入站和移动 CMIN2 入站；LAX T1 监控只列 DMIT backbone、Cogent、Arelion 等国际 transit，不含面向中国大陆的精品接入。需要大陆晚高峰访问质量就盯 Pro（流量需求更大可看 EB），业务用户在海外就选 T1，省下来的预算买不到 CN2 GIA 回程。
 
-想连带对比同代 Eyeball（EB）方案可看站内 [DMIT LAX AS3 全系列补货](https://obvps.com/posts/dmit-lax-as3-pro-quanxilie-buhuo)，美西与日本优化线的横向选型也可参考 [DMIT 美西日本中国大陆优化线路 VPS 补货推荐](https://obvps.com/posts/dmit美西日本中国大陆优化线路vps补货推荐)。
+想连带对比同代 Eyeball（EB）方案可看站内 [DMIT LAX AS3 全系列补货](https://obvps.com/posts/dmit-lax-as3-pro-quanxilie-buhuo/)，美西与日本优化线的横向选型也可参考 [DMIT 美西日本中国大陆优化线路 VPS 补货推荐](https://obvps.com/posts/dmit美西日本中国大陆优化线路vps补货推荐/)。
 
 ## 本次三款套餐一览
 
@@ -48,7 +48,7 @@ Pro 适合大陆访客占比高、晚高峰也要稳的站点和自用节点；T
 
 ## 下单前核对
 
-DMIT 小规格补货去得很快，能顺利加入购物车再付款。规划业务带宽时要把超量限速算进去：Pro 两款高速流量用尽后降到 4Mbps，T1.WEE 降到 100Mbps，不能把 1Gbps 或 4Gbps 端口峰值当全天候保证带宽。流媒体解锁、邮件端口声誉和游戏 UDP 表现随 IP 段波动，开通后自行实测；需要对比美西原生 IP 流媒体机型也可看 [美国洛杉矶 VPS 推荐](https://obvps.com/posts/美国洛杉矶vps推荐完美解锁流媒体)。
+DMIT 小规格补货去得很快，能顺利加入购物车再付款。规划业务带宽时要把超量限速算进去：Pro 两款高速流量用尽后降到 4Mbps，T1.WEE 降到 100Mbps，不能把 1Gbps 或 4Gbps 端口峰值当全天候保证带宽。流媒体解锁、邮件端口声誉和游戏 UDP 表现随 IP 段波动，开通后自行实测；需要对比美西原生 IP 流媒体机型也可看 [美国洛杉矶 VPS 推荐](https://obvps.com/posts/美国洛杉矶vps推荐完美解锁流媒体/)。
 
 按产品线筛选洛杉矶 AS3 库存：
 

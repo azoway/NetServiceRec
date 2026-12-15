@@ -33,7 +33,7 @@ AkileCloud 新上线荷兰阿姆斯特丹地区，首发流量型入门款 NL-Li
 
 ## 相关阅读
 
-- [AkileCloud 德国 9929 VPS 上新：DE9929-Lite 月付 ¥19.90，300M 带宽入门款](https://obvps.com/posts/akilecloud德国9929-de9929-lite推荐)
-- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
-- [Akile CDN 服务推荐：AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile)
-- [AkileCloud SOCKS5代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐)
+- [AkileCloud 德国 9929 VPS 上新：DE9929-Lite 月付 ¥19.90，300M 带宽入门款](https://obvps.com/posts/akilecloud德国9929-de9929-lite推荐/)
+- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming/)
+- [Akile CDN 服务推荐：AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile/)
+- [AkileCloud SOCKS5代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐/)

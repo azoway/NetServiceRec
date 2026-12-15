@@ -50,6 +50,6 @@ A：超出月度额度后不会停机，端口自动限速至共享 10Mbps；急
 
 ## 相关阅读
 
-- [2025台湾流媒体解锁VPS推荐指南 | Taiwan VPS Guide 2025](https://obvps.com/posts/台湾流媒体解锁vps推荐)
-- [流媒体解锁VPS推荐频道介绍 | @streaming_vps](https://obvps.com/posts/流媒体解锁vps推荐频道介绍)
-- [台湾桃园VPS推荐 - HINET动态地址 | 2025年最新配置指南](https://obvps.com/posts/桃园hinet动态地址vps推荐)
+- [2025台湾流媒体解锁VPS推荐指南 | Taiwan VPS Guide 2025](https://obvps.com/posts/台湾流媒体解锁vps推荐/)
+- [流媒体解锁VPS推荐频道介绍 | @streaming_vps](https://obvps.com/posts/流媒体解锁vps推荐频道介绍/)
+- [台湾桃园VPS推荐 - HINET动态地址 | 2025年最新配置指南](https://obvps.com/posts/桃园hinet动态地址vps推荐/)

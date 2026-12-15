@@ -33,5 +33,5 @@ Nodeseek 是一个专注于技术交流与分享的社区，聚集了众多开�
 
 ## 相关阅读
 
-- [流媒体解锁VPS推荐频道介绍](https://obvps.com/posts/流媒体解锁vps推荐频道介绍)
-- [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合)
+- [流媒体解锁VPS推荐频道介绍](https://obvps.com/posts/流媒体解锁vps推荐频道介绍/)
+- [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/)

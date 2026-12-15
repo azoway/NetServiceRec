@@ -171,6 +171,6 @@ Starter 比 Mini 每月多 ¥40，多一个 CPU 核心，硬盘从 10GB 到 20GB
 
 ## 相关阅读
 
-- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
-- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐)
-- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-ONE 月付 ¥16.99，三网双程优化 CN2 GIA，下单送 We Emby 会员](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-one三网优化emby联动推荐)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐/)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-ONE 月付 ¥16.99，三网双程优化 CN2 GIA，下单送 We Emby 会员](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-one三网优化emby联动推荐/)

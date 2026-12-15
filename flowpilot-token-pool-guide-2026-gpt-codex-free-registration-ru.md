@@ -263,4 +263,4 @@ FlowPilot закрывает браузерную часть. Sub2API, CPA, SUB2
 
 ## 相关阅读
 
-- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot)
+- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot/)

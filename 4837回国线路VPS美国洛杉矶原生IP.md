@@ -91,6 +91,6 @@ sysctl -p
 
 ## 相关阅读
 
-- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
-- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐)
-- [2025美国洛杉矶原生IP VPS推荐指南 | 最新洛杉矶VPS解锁服务器评测](https://obvps.com/posts/美国洛杉矶原生静态家宽vps推荐完美解锁流媒体)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐/)
+- [2025美国洛杉矶原生IP VPS推荐指南 | 最新洛杉矶VPS解锁服务器评测](https://obvps.com/posts/美国洛杉矶原生静态家宽vps推荐完美解锁流媒体/)

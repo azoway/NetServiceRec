@@ -46,6 +46,6 @@ New accounts should test `LEB35` first at checkout for the steepest 35% discount
 
 ## Related Reading
 
-- [Virmach VPS Coupon Summary (Chinese)](https://obvps.com/posts/virmach最新活动可用优惠码汇总)
-- [Virmach Active Promo Codes List](https://obvps.com/posts/virmachcodes)
-- [GOST Port Forwarding and Relay Setup on Linux VPS](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
+- [Virmach VPS Coupon Summary (Chinese)](https://obvps.com/posts/virmach最新活动可用优惠码汇总/)
+- [Virmach Active Promo Codes List](https://obvps.com/posts/virmachcodes/)
+- [GOST Port Forwarding and Relay Setup on Linux VPS](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)

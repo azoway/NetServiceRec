@@ -60,5 +60,5 @@ If legitimate visitors receive 522 Connection Timed Out errors through Cloudflar
 
 ## Related Reading
 
-- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发)
-- [使用nftables配置VPS仅允许Cloudflare IP访问Web端口的完整指南](https://obvps.com/posts/vps服务器配置nftables仅允许cloudflare的ip访问web端口)
+- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发/)
+- [使用nftables配置VPS仅允许Cloudflare IP访问Web端口的完整指南](https://obvps.com/posts/vps服务器配置nftables仅允许cloudflare的ip访问web端口/)

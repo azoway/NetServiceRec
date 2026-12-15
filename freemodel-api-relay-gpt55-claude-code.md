@@ -308,6 +308,6 @@ FreeModel 的卖点不是单一模型，而是接入面比较宽。Claude Code�
 
 ## 相关阅读
 
-- [FreeModel: Claude Fable 5, gpt-5.5, Claude Code и OpenAI-compatible API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-ru)
-- [FreeModel Review: Claude Fable 5, GPT-5.5, Claude Code API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-en)
-- [FreeModel limited offer: use gpt-5.6-sol free in WorkBuddy](https://obvps.com/posts/freemodel-workbuddy-gpt56-sol-free-event-en)
+- [FreeModel: Claude Fable 5, gpt-5.5, Claude Code и OpenAI-compatible API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-ru/)
+- [FreeModel Review: Claude Fable 5, GPT-5.5, Claude Code API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-en/)
+- [FreeModel limited offer: use gpt-5.6-sol free in WorkBuddy](https://obvps.com/posts/freemodel-workbuddy-gpt56-sol-free-event-en/)

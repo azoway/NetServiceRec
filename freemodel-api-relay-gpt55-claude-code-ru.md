@@ -310,6 +310,6 @@ FreeModel интересен тем, что закрывает сразу Claude
 
 ## 相关阅读
 
-- [FreeModel Review: Claude Fable 5, GPT-5.5, Claude Code API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-en)
-- [FreeModel 模型中转站推荐：Claude Fable 5、gpt-5.5、Claude Code 和 OpenAI 兼容 API 使用指南](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code)
-- [FreeModel limited offer: use gpt-5.6-sol free in WorkBuddy](https://obvps.com/posts/freemodel-workbuddy-gpt56-sol-free-event-en)
+- [FreeModel Review: Claude Fable 5, GPT-5.5, Claude Code API](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code-en/)
+- [FreeModel 模型中转站推荐：Claude Fable 5、gpt-5.5、Claude Code 和 OpenAI 兼容 API 使用指南](https://obvps.com/posts/freemodel-api-relay-gpt55-claude-code/)
+- [FreeModel limited offer: use gpt-5.6-sol free in WorkBuddy](https://obvps.com/posts/freemodel-workbuddy-gpt56-sol-free-event-en/)

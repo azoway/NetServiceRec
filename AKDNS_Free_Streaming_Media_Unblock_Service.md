@@ -94,5 +94,5 @@ Current Example User Info:
 
 ## 相关阅读
 
-- [AKDNS - 免费全球流媒体解锁DNS服务](https://obvps.com/posts/akdns免费的流媒体解锁服务)
-- [免费的DNS流媒体解锁服务](https://obvps.com/posts/免费的dns流媒体解锁服务)
+- [AKDNS - 免费全球流媒体解锁DNS服务](https://obvps.com/posts/akdns免费的流媒体解锁服务/)
+- [免费的DNS流媒体解锁服务](https://obvps.com/posts/免费的dns流媒体解锁服务/)

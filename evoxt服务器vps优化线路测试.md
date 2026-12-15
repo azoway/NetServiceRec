@@ -63,13 +63,13 @@ Evoxt 把大陆方向的亚太优化落地拆在香港、大阪、吉隆坡三�
    打开 [Evoxt 控制台](https://console.evoxt.com/aff.php?aff=5915) 固定 VM 规格，只在 Premium Network 下切换机房，看清 Region、**Premium Net(+)** 标签、DDoS（是否勾选 **IPv4 Only**）和账单总价后再付款。
 
 2. **三网回程追踪**  
-   拿到机器 IPv4 后，用 `mtr`、`nexttrace` 或一键回程脚本，分别在本地电信、联通、移动网络下各跑一次。香港重点盯电信联通绕不绕日本，大阪确认三网是否走软银 AS，马来西亚重点看电信去回程跳数与延迟。可用脚本整理在 [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合)。
+   拿到机器 IPv4 后，用 `mtr`、`nexttrace` 或一键回程脚本，分别在本地电信、联通、移动网络下各跑一次。香港重点盯电信联通绕不绕日本，大阪确认三网是否走软银 AS，马来西亚重点看电信去回程跳数与延迟。可用脚本整理在 [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/)。
 
 3. **闲时与晚高峰各跑一轮**  
    白天不堵车时哪条线都好看，晚上八点到十一点复测同一组命令，丢包率和单线程拉取速度才能决定月底留哪台。
 
 4. **业务需求单独验真**  
-   流媒体解锁、邮件端口限制、ICMP 禁 ping 策略和回程快慢互不相干，得逐项单测。解锁排查可参考站内 [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务)、[香港流媒体解锁VPS推荐](https://obvps.com/posts/香港流媒体解锁vps推荐) 与 [日本流媒体解锁VPS推荐](https://obvps.com/posts/日本流媒体解锁vps推荐)。
+   流媒体解锁、邮件端口限制、ICMP 禁 ping 策略和回程快慢互不相干，得逐项单测。解锁排查可参考站内 [如何测试VPS是否能完美解锁Netflix流媒体服务](https://obvps.com/posts/如何测试vps是否能完美解锁netflix流媒体服务/)、[香港流媒体解锁VPS推荐](https://obvps.com/posts/香港流媒体解锁vps推荐/) 与 [日本流媒体解锁VPS推荐](https://obvps.com/posts/日本流媒体解锁vps推荐/)。
 
 ## 购买建议与入口
 

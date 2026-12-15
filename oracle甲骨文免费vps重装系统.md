@@ -14,7 +14,7 @@ sudo sed -i 's/^#\?PasswordAuthentication.*/PasswordAuthentication yes/g' /etc/s
 sudo reboot
 ```
 
-SSH 登录**实例 A** 后，执行萌咔一键 DD 脚本将实例 A 重装为目标纯净系统（脚本参数与用法见站内 [使用萌咔脚本更换VPS系统](https://obvps.com/posts/使用萌咔脚本更换vps系统)）。若 Debian/Ubuntu 环境执行 DD 脚本报 `interfaces` 网卡配置错误，先在实例 A 上重装 `ifupdown` 再跑脚本：
+SSH 登录**实例 A** 后，执行萌咔一键 DD 脚本将实例 A 重装为目标纯净系统（脚本参数与用法见站内 [使用萌咔脚本更换VPS系统](https://obvps.com/posts/使用萌咔脚本更换vps系统/)）。若 Debian/Ubuntu 环境执行 DD 脚本报 `interfaces` 网卡配置错误，先在实例 A 上重装 `ifupdown` 再跑脚本：
 
 ```bash
 sudo apt-get autoremove --purge ifupdown; sudo apt-get install ifupdown
@@ -57,7 +57,7 @@ dd if=/dev/sda of=/dev/sdb
 - `https://www.hostloc.com/thread-725006-1-1.html`
 
 相关阅读：
-- [萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)](https://obvps.com/posts/使用萌咔脚本更换vps系统)
-- [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合)
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
-- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
+- [萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)](https://obvps.com/posts/使用萌咔脚本更换vps系统/)
+- [VPS常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)
+- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming/)

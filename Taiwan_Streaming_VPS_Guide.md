@@ -127,7 +127,7 @@ bash <(curl -L -s https://github.com/1-stream/RegionRestrictionCheck/raw/main/ch
 
 ## Related Reading
 
-- [Taiwan Streaming VPS Guide (Chinese Edition)](https://obvps.com/posts/台湾流媒体解锁vps推荐)
-- [AKDNS Free Streaming Media Unblock Service](https://obvps.com/posts/akdns-free-streaming-media-unblock-service)
-- [AkileCloud US VPS Review: 4837 Optimized Line + Native IP + Streaming](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
-- [GOST Port Forwarding and Relay Setup on Linux VPS](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
+- [Taiwan Streaming VPS Guide (Chinese Edition)](https://obvps.com/posts/台湾流媒体解锁vps推荐/)
+- [AKDNS Free Streaming Media Unblock Service](https://obvps.com/posts/akdns-free-streaming-media-unblock-service/)
+- [AkileCloud US VPS Review: 4837 Optimized Line + Native IP + Streaming](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming/)
+- [GOST Port Forwarding and Relay Setup on Linux VPS](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)

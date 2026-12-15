@@ -335,4 +335,4 @@ Sub2API README 已声明可能违反上游 ToS，请自行阅读协议并承担�
 
 ## 相关阅读
 
-- [2026 如何实现 Token 自由：FlowPilot 号池搭建与合规使用指南](https://obvps.com/posts/2026如何实现token自由-号池搭建指南)
+- [2026 如何实现 Token 自由：FlowPilot 号池搭建与合规使用指南](https://obvps.com/posts/2026如何实现token自由-号池搭建指南/)

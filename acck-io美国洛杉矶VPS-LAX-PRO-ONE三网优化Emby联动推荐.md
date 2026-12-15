@@ -58,7 +58,7 @@ acck.io 洛杉矶 LAX PRO 节点共设三档配置：
 
 选法很清晰：预算优先且只跑代理、探针、脚本或小型 API，PRO-ONE 的 1 核 512M 足够胜任；需要 2 核与 150M 端口且月消耗在几百 GB 的选 PRO-MINI；经常拉 Emby 高码率片源或长期跑大流量业务，直接上 2G 内存 + 1000G 流量（配 10 GB 硬盘）的 PRO-PLUS。
 
-横向对比 acck.io 同在洛杉矶的其他系列，LAX9929-MINI 侧重联通 9929 低价 1000G 流量，LAX4837 系列侧重 1Gbps 大端口与大流量，看重电信 CN2 GIA 与移动 CMIN2 回程则认准 LAX PRO。同区域各线对比见：[acck.io LAX PRO-MINI 三网优化推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐)、[acck.io LAX9929-MINI 推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)、[acck.io LAX4837 与双 ISP 静态 IP 选购指南](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐)。
+横向对比 acck.io 同在洛杉矶的其他系列，LAX9929-MINI 侧重联通 9929 低价 1000G 流量，LAX4837 系列侧重 1Gbps 大端口与大流量，看重电信 CN2 GIA 与移动 CMIN2 回程则认准 LAX PRO。同区域各线对比见：[acck.io LAX PRO-MINI 三网优化推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐/)、[acck.io LAX9929-MINI 推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)、[acck.io LAX4837 与双 ISP 静态 IP 选购指南](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐/)。
 
 ## 适合谁与劝退边界
 

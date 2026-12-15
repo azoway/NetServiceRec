@@ -259,4 +259,4 @@ FlowPilot 适合处理浏览器侧的注册和授权动作。Sub2API、CPA、SUB
 
 ## 相关阅读
 
-- [自建 API 中转站完整搭建指南：Sub2API + FlowPilot + Codex接码](https://obvps.com/posts/自建api中转站完整搭建指南-sub2api-flowpilot)
+- [自建 API 中转站完整搭建指南：Sub2API + FlowPilot + Codex接码](https://obvps.com/posts/自建api中转站完整搭建指南-sub2api-flowpilot/)

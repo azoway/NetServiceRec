@@ -157,7 +157,7 @@ rc-service gost status
 
 ## 相关阅读
 
-- [AkileCloud SOCKS5代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐)
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
-- [AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐](https://obvps.com/posts/akilecloud新春促销套餐)
-- [2025新加坡流媒体解锁VPS推荐指南 | Singapore VPS Guide 2025](https://obvps.com/posts/新加坡流媒体解锁vps推荐)
+- [AkileCloud SOCKS5代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐/)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)
+- [AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐](https://obvps.com/posts/akilecloud新春促销套餐/)
+- [2025新加坡流媒体解锁VPS推荐指南 | Singapore VPS Guide 2025](https://obvps.com/posts/新加坡流媒体解锁vps推荐/)

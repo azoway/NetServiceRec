@@ -51,9 +51,9 @@
 
 跑海外建站或常规备用节点，美加欧挑有货且延迟顺眼的即可；看重亚太直连的话，JP SoftBank、JP IIJ、SG 和 HK 蹲的人最多，软银和 IIJ 往往秒空。
 
-注意这批周年庆数字机大多走普通国际路由，不等同于绿云自家的中国大陆优化线。如果你的核心诉求是大陆晚高峰直连，直接看站内整理的 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐) 与 [新加坡 CN Premium Optimized Mini](https://obvps.com/posts/绿云新加坡cn-premium-optimized-mini补货推荐)。此外绿云对长时间占满 CPU 管得比较严，高负载计算任务慎入；付款前先拿官方 [测试 IP 页](https://greencloudvps.com/data-centers.php) 跑一遍本地晚高峰路由。
+注意这批周年庆数字机大多走普通国际路由，不等同于绿云自家的中国大陆优化线。如果你的核心诉求是大陆晚高峰直连，直接看站内整理的 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐/) 与 [新加坡 CN Premium Optimized Mini](https://obvps.com/posts/绿云新加坡cn-premium-optimized-mini补货推荐/)。此外绿云对长时间占满 CPU 管得比较严，高负载计算任务慎入；付款前先拿官方 [测试 IP 页](https://greencloudvps.com/data-centers.php) 跑一遍本地晚高峰路由。
 
-想对比绿云同年的常规三年付和大盘鸡定位，也可翻看 [GreenCloudVPS 2026 独立日促销](https://obvps.com/posts/greencloudvps-2026-independence-day-sale)——独立日主打 7777MB 常规款和 4TB SATA 存储盘，周年庆则集中在数字系列闪购。
+想对比绿云同年的常规三年付和大盘鸡定位，也可翻看 [GreenCloudVPS 2026 独立日促销](https://obvps.com/posts/greencloudvps-2026-independence-day-sale/)——独立日主打 7777MB 常规款和 4TB SATA 存储盘，周年庆则集中在数字系列闪购。
 
 ## 下单与翻倍申请步骤
 
@@ -81,7 +81,7 @@
 
 ### 周年庆数字机适合中国大陆直连吗？
 
-大部分属于普通国际线路，并非 CN Premium Optimized 系列。刚需大陆三网优化建议单看 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐)。
+大部分属于普通国际线路，并非 CN Premium Optimized 系列。刚需大陆三网优化建议单看 [绿云 CN Premium Optimized 服务器推荐](https://obvps.com/posts/绿云cn-premium-optimized服务器推荐/)。
 
 ### 没注册过绿云账号怎么提前准备？
 

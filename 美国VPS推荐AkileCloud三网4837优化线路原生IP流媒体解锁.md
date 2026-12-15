@@ -80,6 +80,6 @@ Mini 是两档里更便宜的入门款，1 核 1024MB 内存，跑单人代理�
 
 ## 相关阅读
 
-- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
-- [acck.io 美国洛杉矶 VPS 推荐：三网 4837 优化、原生 IP 与双 ISP 静态 IP（AMD EPYC 7K62）选购指南 | 2026](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐)
-- [Akile CDN 服务推荐：AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile)
+- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming/)
+- [acck.io 美国洛杉矶 VPS 推荐：三网 4837 优化、原生 IP 与双 ISP 静态 IP（AMD EPYC 7K62）选购指南 | 2026](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐/)
+- [Akile CDN 服务推荐：AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile/)

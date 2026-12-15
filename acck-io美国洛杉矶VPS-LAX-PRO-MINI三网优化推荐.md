@@ -45,7 +45,7 @@ acck.io 在洛杉矶区域目前有多条产品线，容易混淆。下面把三
 
 如果你的需求偏向稳定低延迟回国，流量消耗不大，LAX PRO-MINI 的 200M 端口 + 三网优化线路够用。如果你更看重流量额度和大端口，LAX4837-MINI 的 1000M 带宽 + 1000G 流量更划算。
 
-想了解 LAX4837 系列的完整套餐和双 ISP 静态 IP 选项，可对照 [acck.io 美国洛杉矶 VPS LAX4837 选购指南](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐)；低价入门款与更低档三网双程款可看 [acck.io LAX9929-MINI 推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐) 与 [acck.io LAX PRO-ONE 三网双程优化推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-one三网优化emby联动推荐)。
+想了解 LAX4837 系列的完整套餐和双 ISP 静态 IP 选项，可对照 [acck.io 美国洛杉矶 VPS LAX4837 选购指南](https://obvps.com/posts/acck-io美国洛杉矶vps-lax4837与双isp静态ip推荐/)；低价入门款与更低档三网双程款可看 [acck.io LAX9929-MINI 推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/) 与 [acck.io LAX PRO-ONE 三网双程优化推荐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-one三网优化emby联动推荐/)。
 
 ## 适合哪些用户？
 

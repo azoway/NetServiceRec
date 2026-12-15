@@ -43,6 +43,6 @@ bash <(curl -s https://raw.githubusercontent.com/azoway/across/main/nftables/nft
 
 ## 相关阅读
 
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
-- [德国BGP服务器VPS推荐 - 高速稳定德国服务器 | 2025年最新配置指南](https://obvps.com/posts/德国bgp服务器vps推荐)
-- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速/)
+- [德国BGP服务器VPS推荐 - 高速稳定德国服务器 | 2025年最新配置指南](https://obvps.com/posts/德国bgp服务器vps推荐/)
+- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发/)

@@ -65,6 +65,6 @@ apt install php-cgi php-fpm php-curl php-gd php-mbstring php-xml php-sqlite3 sql
 
 ## 相关阅读
 
-- [萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)](https://obvps.com/posts/使用萌咔脚本更换vps系统)
-- [vps上使用caddy layer4四层流量转发](https://obvps.com/posts/vps上使用caddy-layer4四层流量转发)
-- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发)
+- [萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)](https://obvps.com/posts/使用萌咔脚本更换vps系统/)
+- [vps上使用caddy layer4四层流量转发](https://obvps.com/posts/vps上使用caddy-layer4四层流量转发/)
+- [debian安装配置nftables端口转发](https://obvps.com/posts/debian安装配置nftables端口转发/)

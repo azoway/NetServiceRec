@@ -160,4 +160,4 @@ Mini 只有 `500GB` 月流量。对普通个人服务够用，但如果你准备
 
 ## 相关阅读
 
-- [绿云 VPS 2026 独立日促销](https://obvps.com/posts/greencloudvps-2026-independence-day-sale)
+- [绿云 VPS 2026 独立日促销](https://obvps.com/posts/greencloudvps-2026-independence-day-sale/)

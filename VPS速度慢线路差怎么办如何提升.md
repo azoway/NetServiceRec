@@ -2,7 +2,7 @@
 
 家里的 VPS 测速不好看、晚高峰丢包、直连抖动大，不一定马上换商家。很多问题出在本机 TCP 栈、入口 IP 选路，或缺一层更稳的中转。下文按「改动小 → 改动大」排：先在 Linux 上开 BBR 和 fq，站点走 Cloudflare 时可考虑优选边缘 IP；若瓶颈在跨境入口，再用 AKCDN 的 IX/CCN 专线转发，配合社区工具自动维护动态入口白名单。
 
-涉及具体转发实测与选包细节时，可对照 [akcdn_auto 项目仓库](https://github.com/azoway/akcdn_auto)、[AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide) 以及 [AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile)。
+涉及具体转发实测与选包细节时，可对照 [akcdn_auto 项目仓库](https://github.com/azoway/akcdn_auto)、[AKCDN SH-HK 沪港 IX CCN 专线实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/) 以及 [AKCDN 流量转发套餐怎么选](https://obvps.com/posts/cdn中转服务推荐akile/)。
 
 ## 先判断慢在哪一段
 
@@ -17,7 +17,7 @@
 
 **BBR** 是 Google 提出的拥塞控制算法，在高延迟、有一定丢包的链路上，往往比传统 cubic 更容易把带宽吃满。**fq**（Fair Queue）配合 BBR 做队列调度，减少 bufferbloat。它们只能优化「你的 VPS 怎么发 TCP」，不能改掉北京到香港绕美这类路由；对已经瓶颈在国际出口的 VPS，体感可能有限，但开起来成本低，值得先做。
 
-内核需支持 `tcp_bbr`（多数较新的 Debian/Ubuntu 发行版在启用了相应模块后即可使用）。本站多篇 VPS 教程沿用同一套写法，核心是把默认队列设为 `fq`，并把 IPv4 TCP 拥塞控制切到 `bbr`，然后 `sysctl -p` 生效。示例（与 [德国 BGP VPS 推荐](https://obvps.com/posts/德国bgp服务器vps推荐) 文中一致）：
+内核需支持 `tcp_bbr`（多数较新的 Debian/Ubuntu 发行版在启用了相应模块后即可使用）。本站多篇 VPS 教程沿用同一套写法，核心是把默认队列设为 `fq`，并把 IPv4 TCP 拥塞控制切到 `bbr`，然后 `sysctl -p` 生效。示例（与 [德国 BGP VPS 推荐](https://obvps.com/posts/德国bgp服务器vps推荐/) 文中一致）：
 
 ```bash
 echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
@@ -25,7 +25,7 @@ echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
 
-OpenVZ/KVM 环境不同，有的主机商禁止改 sysctl；魔改 BBR 一类脚本在 [测试脚本汇总](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合) 里有收录，是否使用自行权衡风险。改完后用同一条测速命令对比前后即可，不必指望 BBR 单独解决晚高峰跨境拥塞。
+OpenVZ/KVM 环境不同，有的主机商禁止改 sysctl；魔改 BBR 一类脚本在 [测试脚本汇总](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合/) 里有收录，是否使用自行权衡风险。改完后用同一条测速命令对比前后即可，不必指望 BBR 单独解决晚高峰跨境拥塞。
 
 ## Cloudflare 优选 IP 是什么、何时有用
 
@@ -37,7 +37,7 @@ OpenVZ/KVM 环境不同，有的主机商禁止改 sysctl；魔改 BBR 一类脚
 
 当问题主要在**跨境入口**而不是 VPS 内网时，在「落地 VPS」外面加一层 **[AKCDN](https://cdn.akile.ai/?ref=48521618)** 转发，是本站经常讨论的办法。AKCDN 按流量包卖，在控制台建 **TCP/UDP 四层转发规则**：客户端连平台给的**入口节点**，平台再把流量转到你的**目标 VPS**。这样优化的是「你家 → 入口」这一段，落地机仍用你熟悉的机房。
 
-其中 **沪港 SH-HK** 等入口把 **IX（互联网交换中心）与 CCN 专线接入** 打包进产品：上海侧由 AKCDN 承接，用户通常**不必自备国内前置机**（与要求自己买前置转发的入口不同）。根据站内 [SH-HK 实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide) 整理：**10 元中包、20 元大包、50 元超大包** 可正常走 SH-HK；**5 元小包** 在面板里虽能选该入口，实际链路不通，属于档位与接入点分配问题，不是白名单或落地配置单独能修的。
+其中 **沪港 SH-HK** 等入口把 **IX（互联网交换中心）与 CCN 专线接入** 打包进产品：上海侧由 AKCDN 承接，用户通常**不必自备国内前置机**（与要求自己买前置转发的入口不同）。根据站内 [SH-HK 实测](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/) 整理：**10 元中包、20 元大包、50 元超大包** 可正常走 SH-HK；**5 元小包** 在面板里虽能选该入口，实际链路不通，属于档位与接入点分配问题，不是白名单或落地配置单独能修的。
 
 | 套餐 | 站内整理的 SH-HK | 公开套餐参数（30 天） |
 | --- | --- | --- |
@@ -46,9 +46,9 @@ OpenVZ/KVM 环境不同，有的主机商禁止改 sysctl；魔改 BBR 一类脚
 | 20 元大包 | 正常 | 800 GB，限速 2000 Mbps |
 | 50 元超大包 | 正常 | 2 TB，限速 5000 Mbps |
 
-AKCDN 宣传材料常强调 IX/CCN 专线在晚高峰仍较稳、较快，社区用户反馈也确实有人用它缓解高峰时段抖动。不过入口多为共享资源，实际晚高峰表现还取决于当地宽带到上海入口的路由、落地机带宽与当时负载，只能作体验参考，不算 SLA 承诺。想先低成本试 IX 架构、又愿意自己维护前置机的，还可以对照 [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路)（阿里云 G 口 + AKCDN + 亚太 VPS 组合），和免前置的 SH-HK 是两条路线。
+AKCDN 宣传材料常强调 IX/CCN 专线在晚高峰仍较稳、较快，社区用户反馈也确实有人用它缓解高峰时段抖动。不过入口多为共享资源，实际晚高峰表现还取决于当地宽带到上海入口的路由、落地机带宽与当时负载，只能作体验参考，不算 SLA 承诺。想先低成本试 IX 架构、又愿意自己维护前置机的，还可以对照 [低成本体验顶级 IX 线路](https://obvps.com/posts/低成本体验顶级的ix线路/)（阿里云 G 口 + AKCDN + 亚太 VPS 组合），和免前置的 SH-HK 是两条路线。
 
-使用前要过两道门槛：**档位**（SH-HK 至少 10 元档）和**入口来源白名单**（每个监听端口通常只认一个 IPv4 /32）。规则在 [AKCDN 控制台](https://cdn.akile.ai/?ref=48521618) 创建，密钥勿泄露；详细填表与排障见 [SH-HK 指南](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide)。
+使用前要过两道门槛：**档位**（SH-HK 至少 10 元档）和**入口来源白名单**（每个监听端口通常只认一个 IPv4 /32）。规则在 [AKCDN 控制台](https://cdn.akile.ai/?ref=48521618) 创建，密钥勿泄露；详细填表与排障见 [SH-HK 指南](https://obvps.com/posts/akcdn-sh-hk-ix-no-frontend-guide/)。
 
 ## 在 VPS 上部署 akcdn_auto：自动更新白名单
 
@@ -69,13 +69,13 @@ curl -fsSL https://raw.githubusercontent.com/azoway/akcdn_auto/main/run.sh \
 
 和 [akcdn_api](https://github.com/azoway/akcdn_api) 相比，后者是自托管 HTTP 小服务，同样面向更新 `entry_whitelist` 并附带 QuanX 等示例，思路和「VPS 敲门 + 读日志」不同，按自己顺手的维护方式选即可。
 
-多设备共用动态家庭宽带出口、希望公网 IP 一变就自动写回白名单时，很适合上 `akcdn_auto`；记得在敲门 VPS 本机防火墙与主机商安全组同时放行 SSH 及敲门端口的 TCP/UDP。白名单必须填客户端上网公网 IP，别误填成落地机 IP。若是 [G 口前置 + AKCDN IX](https://obvps.com/posts/低成本体验顶级的ix线路) 架构，白名单应填前置机访问 AKCDN 时的固定公网 IP，而不是家里宽带，这种稳定 egress 场景直接手填一次即可，不必用敲门 VPS 追家庭动态地址。此外 CGNAT 与私网段来源会被跳过，手机 4G 与 Wi-Fi 互切等于换出口，需要重新触发敲门。
+多设备共用动态家庭宽带出口、希望公网 IP 一变就自动写回白名单时，很适合上 `akcdn_auto`；记得在敲门 VPS 本机防火墙与主机商安全组同时放行 SSH 及敲门端口的 TCP/UDP。白名单必须填客户端上网公网 IP，别误填成落地机 IP。若是 [G 口前置 + AKCDN IX](https://obvps.com/posts/低成本体验顶级的ix线路/) 架构，白名单应填前置机访问 AKCDN 时的固定公网 IP，而不是家里宽带，这种稳定 egress 场景直接手填一次即可，不必用敲门 VPS 追家庭动态地址。此外 CGNAT 与私网段来源会被跳过，手机 4G 与 Wi-Fi 互切等于换出口，需要重新触发敲门。
 
 ## 怎么组合：一条可执行的优化顺序
 
 1. **本机**：先开 BBR + fq，跑同一条脚本复测。
 2. **站点走 CF**：确认流量确实经 Cloudflare 代理后，再测优选边缘 IP，并定期复测。
-3. **跨境 VPS/代理仍差**：确认落地 VPS 本身带宽尚可后，用 **10 元及以上** AKCDN 包试 SH-HK 或其它入口；小包连通性测试见 [套餐选购文](https://obvps.com/posts/cdn中转服务推荐akile)。
+3. **跨境 VPS/代理仍差**：确认落地 VPS 本身带宽尚可后，用 **10 元及以上** AKCDN 包试 SH-HK 或其它入口；小包连通性测试见 [套餐选购文](https://obvps.com/posts/cdn中转服务推荐akile/)。
 4. **白名单**：固定公网 IP 直接去控制台手改即可；动态家庭宽带则在敲门 VPS 上装 **akcdn_auto**，并按仓库 README 配好客户端 fallback 自动触发加白。
 
 晚高峰对比实测一步都别省。改前和改后务必卡在同一时段测，数据才算数。

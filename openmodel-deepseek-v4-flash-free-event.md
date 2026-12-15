@@ -150,6 +150,6 @@ OpenModel 这次活动适合用来低成本测试多模型网关：`deepseek-v4-
 
 ## 相关阅读
 
-- [local.ai：独立本地 AI 基准测试平台 + 推荐活动赢 DGX Spark 和 Mac Mini](https://obvps.com/posts/local-ai-benchmark-referral-dgx-spark-mac-mini)
-- [Релей API моделей AkileCloud: GPT, Claude, DeepSeek и GLM](https://obvps.com/posts/大模型中转站推荐akilecloud-ru)
-- [AkileCloud API Relay Review: GPT, Claude, DeepSeek, GLM in One Key](https://obvps.com/posts/大模型中转站推荐akilecloud-en)
+- [local.ai：独立本地 AI 基准测试平台 + 推荐活动赢 DGX Spark 和 Mac Mini](https://obvps.com/posts/local-ai-benchmark-referral-dgx-spark-mac-mini/)
+- [Релей API моделей AkileCloud: GPT, Claude, DeepSeek и GLM](https://obvps.com/posts/大模型中转站推荐akilecloud-ru/)
+- [AkileCloud API Relay Review: GPT, Claude, DeepSeek, GLM in One Key](https://obvps.com/posts/大模型中转站推荐akilecloud-en/)

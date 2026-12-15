@@ -90,9 +90,9 @@ T1 明确不做 China Optimization，只走国际、亚美与美国本土普通�
 
 ## 相关阅读
 
-- [DMIT 洛杉矶 PRO & T1 套餐补货](https://obvps.com/posts/dmit洛杉矶pro-t1套餐补货)
-- [DMIT 洛杉矶 CN2 GIA / 9929 与日本东京 VPS推荐](https://obvps.com/posts/dmit美西日本中国大陆优化线路vps补货推荐)
-- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
-- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐)
+- [DMIT 洛杉矶 PRO & T1 套餐补货](https://obvps.com/posts/dmit洛杉矶pro-t1套餐补货/)
+- [DMIT 洛杉矶 CN2 GIA / 9929 与日本东京 VPS推荐](https://obvps.com/posts/dmit美西日本中国大陆优化线路vps补货推荐/)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)
+- [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-MINI 三网优化线路，原生 IP + AMD EPYC 7452，月付 ¥54.99](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-mini三网优化推荐/)
 
 > 本文基于 DMIT 官方公开页面与购物车筛选页信息整理。价格、库存、计费周期、换 IP 规则和线路说明可能随时变动，请以官网实时页面为准。

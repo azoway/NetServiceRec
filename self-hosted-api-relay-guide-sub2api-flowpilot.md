@@ -607,4 +607,4 @@ That order keeps troubleshooting manageable and gives you a clean path from firs
 
 ## 相关阅读
 
-- [FlowPilot token pool guide 2026: GPT, Codex free registration](https://obvps.com/posts/flowpilot-token-pool-guide-2026-gpt-codex-free-registration)
+- [FlowPilot token pool guide 2026: GPT, Codex free registration](https://obvps.com/posts/flowpilot-token-pool-guide-2026-gpt-codex-free-registration/)
