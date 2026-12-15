@@ -1,22 +1,20 @@
 # Taiwan Streaming VPS Guide 2025
 
-> 围绕「Taiwan Streaming VPS Guide 2025」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+This guide covers five Taiwan streaming VPS plans starting from ¥14.88/month for TWLite-One up to high-bandwidth TW-Dynamic-1G and TW-Static-2G editions, along with regional DNS setup commands. Every plan includes DNS unlocking support for Taiwan Netflix, Disney+, and ChatGPT without mainland China optimized routes, making them best suited for overseas access or relay setups.
 
-## 🌟 Service Features
+## Service Features
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+- DNS unlocking for Taiwan streaming content
+- No mainland China optimized routes
+- Netflix unlocking support
+- Disney+ unlocking support
+- ChatGPT unlocking support
 
-- 🎯 DNS unlocking for Taiwan streaming content
-- 🚀 No mainland China optimized routes
-- 🎬 Netflix unlocking support
-- 🏰 Disney+ unlocking support
-- 🤖 ChatGPT unlocking support
+## Package Recommendations
 
-## 💻 Package Recommendations
+### Personal User Packages
 
-### 🏠 Personal User Packages
-
-#### 1️⃣ TWLite-Mini Starter Package
+#### 1. TWLite-Mini Starter Package
 ```properties
 Specifications:
 📌 CPU: 1 Core
@@ -29,9 +27,9 @@ Specifications:
 💰 Price: ¥24.99/month
 🔄 Traffic Reset: ¥20.00
 ```
-[👉 Buy Now](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=11&planId=827&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+[Order TWLite-Mini](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=11&planId=827&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-#### 2️⃣ TWLite-One Economy Package
+#### 2. TWLite-One Economy Package
 ```properties
 Specifications:
 📌 CPU: 1 Core
@@ -44,9 +42,9 @@ Specifications:
 💰 Price: ¥14.88/month
 🔄 Traffic Reset: ¥7.00
 ```
-[👉 Buy Now](https://acck.io/shop/server?type=traffic&areaId=3&nodeId=5&planId=50&aff_code=ea428d86-959e-4efc-8888-8a7eeab51e52)
+[Order TWLite-One](https://acck.io/shop/server?type=traffic&areaId=3&nodeId=5&planId=50&aff_code=ea428d86-959e-4efc-8888-8a7eeab51e52)
 
-#### 3️⃣ TWLite-Starter Standard Package
+#### 3. TWLite-Starter Standard Package
 ```properties
 Specifications:
 📌 CPU: 1 Core
@@ -59,9 +57,9 @@ Specifications:
 💰 Price: ¥43.74/month
 🔄 Traffic Reset: ¥36.00
 ```
-[👉 Buy Now](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=11&planId=828&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+[Order TWLite-Starter](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=11&planId=828&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-### 👥 Team User Packages
+### Team User Packages
 
 #### TW-Dynamic-1G Team Edition
 ```properties
@@ -76,9 +74,9 @@ Specifications:
 💰 Price: ¥411.10/month
 🔄 Traffic Reset: ¥10.00
 ```
-[👉 Buy Now](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=16&planId=859&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+[Order TW-Dynamic-1G](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=16&planId=859&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-### 🎯 TikTok Special Package
+### TikTok Special Package
 
 #### TW-Static-2G High-Purity IP Edition
 ```properties
@@ -93,11 +91,11 @@ Specifications:
 💰 Price: ¥611.00/month
 🔄 Traffic Reset: ¥20.00
 ```
-[👉 Buy Now](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=21&planId=906&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+[Order TW-Static-2G](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=21&planId=906&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-## ⚙️ DNS Setup Guide
+## DNS Setup Guide
 
-### 🌐 Available DNS Servers
+### Available DNS Servers
 | Region | DNS Server |
 |--------|------------|
 | Default | 154.83.83.83 |
@@ -109,32 +107,27 @@ Specifications:
 | UK | 154.83.83.89 |
 | Germany | 154.83.83.90 |
 
-### 🛠️ Quick Setup Method
+### Quick Setup Method
 
-1. Using default DNS (recommended):
+1. Configure the default DNS server:
 ```bash
 cp /etc/resolv.conf /etc/resolv.conf.bak && echo "nameserver 154.83.83.83" > /etc/resolv.conf
 ```
 
-2. Streaming service unlock test:
+2. Run the streaming unlock check script:
 ```bash
 bash <(curl -L -s https://github.com/1-stream/RegionRestrictionCheck/raw/main/check.sh) -M 4
 ```
 
-## 📝 Important Notes
+## Important Notes
 
-- ⚠️ Unlock test results are for reference only, actual usage may vary
-- 🔄 You can switch between different regional DNS servers as needed
-- 💾 Backup original configuration before changing DNS settings
-- 🌐 Default DNS server is suitable for most scenarios
+- Back up `/etc/resolv.conf` before modifying system DNS settings.
+- The default `154.83.83.83` resolver fits most Taiwan streaming workloads, while regional resolvers (`154.83.83.84` through `154.83.83.90`) let you switch unlock regions on demand.
+- Streaming platform IP policies shift over time, so run the check script after provisioning and verify live stock and pricing on the checkout page.
 
-## 📌 选购说明
+## Related Reading
 
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
-
-## 相关阅读
-
-- [2025台湾流媒体解锁VPS推荐指南 | Taiwan VPS Guide 2025](https://obvps.com/posts/台湾流媒体解锁vps推荐)
-- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
-- [AkileCloud US VPS Detailed Review: 4837 Optimized Line + Native IP + Streaming …](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
+- [Taiwan Streaming VPS Guide (Chinese Edition)](https://obvps.com/posts/台湾流媒体解锁vps推荐)
+- [AKDNS Free Streaming Media Unblock Service](https://obvps.com/posts/akdns-free-streaming-media-unblock-service)
+- [AkileCloud US VPS Review: 4837 Optimized Line + Native IP + Streaming](https://obvps.com/posts/akilecloud-us-vps-review-4837-optimized-line-native-ip-streaming)
+- [GOST Port Forwarding and Relay Setup on Linux VPS](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)

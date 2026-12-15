@@ -1,32 +1,24 @@
 # TierHive NAT VPS 推荐：新加坡最便宜的服务器 + Alpine + GOST SOCKS5
 
-> 这篇文章围绕「TierHive NAT VPS 推荐：新加坡最便宜的服务器 + Alpine + GOST SOCKS5」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
+TierHive 是一家采用 NAT 架构、按小时计费的海外 VPS 平台，新加坡节点最小规格 128 MB 内存配 1 GB NVMe 硬盘折合月成本仅约 0.1 美元量级。本文记录在该机型上装好 Alpine Linux、挂载 256 MB swap，并用 GOST v3 搭建 SOCKS5 代理与 OpenRC 后台自启的完整步骤，适合想低成本留一个新加坡轻量出口且熟悉面板端口转发的玩家。
 
----
+## TierHive 平台特点与实测配置
 
-## 一、为什么写这篇
+[TierHive](https://tierhive.com/r/3CF119212CF2) 主打 **NAT 架构 + 按小时计费**：实例不带独立公网 IPv4，入站连接统一在控制台配置端口转发，账号侧同时提供 **/24 私网** 与跨机房 mesh 组网，面板里还集成了 HAProxy、SSL、邮件中继、数据库卸载与网络盘等配套功能。
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+本文测试机选在 **新加坡节点**（底层与 **OVH** 相关，具体以控制台显示为准），开的是最低配 **128 MB 内存 + 1 GB NVMe**，系统选 **Alpine Linux**，手动补上 **256 MB swap** 后跑 **GOST** 的 **SOCKS5** 服务，长期常驻很稳，按小时账单折算下来每月只需 **0.1 美元量级**。
 
-[TierHive](https://tierhive.com/r/3CF119212CF2) 是 **NAT 架构 + 按小时计费** 的 VPS 平台：没有独立公网 IPv4，通过面板做端口转发；账号侧有 **/24 私网** 与跨机房 mesh 等能力。官网提供 HAProxy、SSL、邮件中继、数据库卸载、网络盘等配套。
+## 注册与机型选择
 
-作者在 **新加坡节点**（底层与 **OVH** 相关，以控制台为准）使用 **最小规格：128 MB 内存 + 1 GB NVMe**，系统为 **Alpine Linux**，另加 **256 MB swap**，用 **GOST** 搭建 **SOCKS5**，长期运行稳定；折合月成本约 **0.1 美元量级**（以实际 hourly 账单为准）。
+1. 打开 [TierHive 注册页面](https://tierhive.com/r/3CF119212CF2) 开通账号（小额试用额度或最低充值约 $3 等试用政策以官网为准）。
+2. 新建实例时地域选 **Singapore**，系统镜像选 **Alpine**，硬件规格挑 **128M / 1G** 起步档。
+3. 记住 NAT 机的网络边界：凡是需要从公网连入的端口，都得先去控制面板添加端口转发规则；如果 SOCKS5 只通过内网 mesh 或 SSH 隧道调用，不暴露公网端口反而更省心。
 
----
-
-## 二、注册与机型选择
-
-1. 打开：<https://tierhive.com/r/3CF119212CF2> 注册（试用政策以官网为准，常见为小额试用额度、最低充值约 $3 等）。
-2. 创建 VPS 时选择：**Singapore**，镜像 **Alpine**，资源选 **128M / 1G** 或你需要的档位。
-3. NAT 说明：对外服务需在面板配置 **端口转发**；若 SOCKS5 仅作出站或仅本机/隧道访问，可减少公网暴露面。
-
----
-
-## 三、Alpine 基础与 256 MB Swap
+## Alpine 基础与 256 MB Swap
 
 ### 创建固定 256 MB 的 swap 文件
 
-与常见「Gost + 小内存 VPS」方案一致，**128 MB 内存强烈建议加 swap**，这里固定为 **256 MB**：
+跑「Gost + 小内存 VPS」这套组合时，**128 MB 内存强烈建议先挂 swap**，防止拉包或突发连接直接触发 OOM。下面在 Alpine 上创建固定的 **256 MB** 交换文件并写入开机挂载：
 
 ```sh
 dd if=/dev/zero of=/swapfile bs=1M count=256 status=progress
@@ -36,14 +28,14 @@ swapon /swapfile
 grep -q '/swapfile' /etc/fstab || echo '/swapfile none swap sw 0 0' >> /etc/fstab
 ```
 
-可选：降低「过早换出」的倾向（按喜好调整，例如 30～60）：
+如果不想内核太积极地「过早换出」内存页，可以把 `swappiness` 压到 30～60 之间（这里设 40）：
 
 ```sh
 echo 'vm.swappiness=40' >> /etc/sysctl.conf
 sysctl -p
 ```
 
-确认：
+跑完验证内存与 swap 是否生效，顺带更新软件源索引：
 
 ```sh
 free -h
@@ -51,18 +43,18 @@ swapon --show
 apk update
 ```
 
----
+## 安装与配置 GOST v3
 
-## 四、GOST 安装（对齐常见配置流程）
+### 1. 查看架构并下载二进制
 
-### 1. 查看架构并下载
+先确认机器 CPU 架构：
 
 ```sh
 uname -m
 # x86_64 → amd64；aarch64 → arm64
 ```
 
-从 [go-gost/gost Releases](https://github.com/go-gost/gost/releases) 下载对应 **linux_amd64** 或 **linux_arm64** 压缩包。以下为 **v3.2.6** 示例（若已有新版本，请把 URL 中的版本号改成 release 页上的文件名）：
+对照 [go-gost/gost Releases](https://github.com/go-gost/gost/releases) 下载匹配的 **linux_amd64** 或 **linux_arm64** 压缩包。下面以 **v3.2.6** 为例（若官方已发新版，替换 URL 里的版本号即可）：
 
 ```sh
 cd /usr/local/bin
@@ -78,16 +70,16 @@ chmod +x gost
 ./gost -V
 ```
 
-### 2. 使用 YAML 配置（GOST v3 推荐方式）
+### 2. 编写 YAML 配置文件
 
-创建配置目录与文件：
+GOST v3 推荐直接用 YAML 管理监听与认证。新建配置目录与文件：
 
 ```sh
 mkdir -p /etc/gost
 vi /etc/gost/config.yaml
 ```
 
-**示例 A：带账号密码的 SOCKS5（监听所有接口，适合 NAT 上配合面板转发端口）**
+**示例 A：带账号密码认证的 SOCKS5（监听全接口，配合 TierHive 面板转发端口对外提供服务）**
 
 ```yaml
 services:
@@ -103,7 +95,7 @@ services:
       type: tcp
 ```
 
-**示例 B：仅本机监听（更安全，配合 SSH -D 或 VPN 再访问）**
+**示例 B：仅监听本机回环地址（配合 SSH `-D`、VPN 或私网隧道访问，不暴露公网）**
 
 ```yaml
 services:
@@ -115,21 +107,23 @@ services:
       type: tcp
 ```
 
-前台测试（确认无报错后再做服务化）：
+先在前台跑一次，确认语法和端口没报错再挂后台服务：
 
 ```sh
 /usr/local/bin/gost -C /etc/gost/config.yaml
 ```
 
-客户端用 `服务器IP:面板转发端口` 或 `127.0.0.1:1080`（视你的监听方式而定）连接 SOCKS5。
+客户端按监听模式填 `服务器公网IP:面板外部转发端口` 或 `127.0.0.1:1080` 测试连通即可。
 
-### 3. 使用 OpenRC 在 Alpine 上常驻（与「配置完成后交给 init」的步骤一致）
+### 3. 配置 OpenRC 开机常驻
+
+Alpine 默认采用 OpenRC 管理进程，按「配置完成后交给 init」的惯例新建服务脚本：
 
 ```sh
 vi /etc/init.d/gost
 ```
 
-写入（注意路径与配置文件一致）：
+写入以下内容（核对二进制路径与配置文件路径一致）：
 
 ```sh
 #!/sbin/openrc-run
@@ -146,6 +140,8 @@ depend() {
 }
 ```
 
+赋予执行权限并加入默认运行级别启动：
+
 ```sh
 chmod +x /etc/init.d/gost
 rc-update add gost default
@@ -153,32 +149,15 @@ rc-service gost start
 rc-service gost status
 ```
 
----
+## 安全与计费注意事项
 
-## 五、安全与计费提示
+只要把 SOCKS5 端口通过 TierHive 面板映射到公网，就**必须启用强用户名密码认证**，否则很快会被全网扫描器扫出来当肉鸡滥用；仅自用时优先走本机回环加 SSH 隧道，同时遵守服务商 AUP 条款。计费方面，TierHive 虽然按小时扣费，但社区里运营方曾说明过**单次实例最短按 1 小时计费**等规则，频繁销毁重建同样会滚出账单，建议在单台实例里把配置调通后再长期挂机。
 
-- **认证**：公网可达的 SOCKS5 务必 **用户名密码** 或 **仅内网/SSH 隧道**，并配合 TierHive **端口转发** 最小暴露。
-- **合规**：遵守服务商 AUP 与当地法律，勿用于未授权访问或滥用。
-- **计费**：按小时计费；论坛中运营方曾说明 **最短按 1 小时计费** 等规则，反复重装/调试会有成本，建议先本地验证配置再长期开机。
-
----
-
-## 六、小结
-
-- **商家**：[TierHive](https://tierhive.com/r/3CF119212CF2) — NAT、小时计费、多机房、控制面板功能较全。  
-- **作者方案**：新加坡最小机 + Alpine 128MB + **256 MB swap** + GOST SOCKS5，轻量稳定、月费极低。  
-- **GOST 方案结构**：安装二进制 → `/etc/gost/config.yaml` 定义 `services` → `gost -C` 前台测试 → OpenRC 后台自启
-
-**再次附上推荐链接：**  
-<https://tierhive.com/r/3CF119212CF2>
-
-## 📌 选购说明
-
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
+- [TierHive 官网注册入口](https://tierhive.com/r/3CF119212CF2)
 
 ## 相关阅读
 
 - [AkileCloud SOCKS5代理服务推荐](https://obvps.com/posts/akilecloud-socks5代理服务推荐)
+- [gost下载安装配置vps进行端口转发中转加速](https://obvps.com/posts/gost下载安装配置vps进行端口转发中转加速)
 - [AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐](https://obvps.com/posts/akilecloud新春促销套餐)
 - [2025新加坡流媒体解锁VPS推荐指南 | Singapore VPS Guide 2025](https://obvps.com/posts/新加坡流媒体解锁vps推荐)

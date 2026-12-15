@@ -25,7 +25,7 @@ acck.io 这次放出的香港特价机是 100 台限量，型号 NHKStd-One。�
 | IPv6 | 1 个 |
 | 价格 | ¥9.99 / 月 |
 
-几个数字放到一起看，1Gbps 端口配 1000G 月流量，满速跑大约两个半小时就用完额度。跟所有"大带宽小流量"的机型一样，它的价值不在持续跑满，在于临时需要大口子时能立刻起来。
+几个数字放到一起看，1Gbps 端口配 1000G 月流量，满速跑大约两个半小时就用完额度。跟所有「大带宽小流量」的机型一样，它的价值不在持续跑满，在于临时需要大口子时能立刻起来。
 
 真正会咬人的是 5 GB 硬盘。公开的 YABS 记录显示，这套系统装完 Debian 12 后已用 3.6 GB，剩余不到 1.5 GB，连磁盘读写测试都因为空间不足被跳过了。想在这台机器上跑 Docker、装面板、留日志，基本都会卡在磁盘上。
 
@@ -65,7 +65,7 @@ NHK 系列不做大陆优化，这件事官方自己写在商品页上。不同�
 
 公开测试里这台机器的 IPv4 解锁了 Netflix、Disney+、Amazon Prime、YouTube Premium 等一批港区服务，看起来不错。但解锁结果跟 IP 段、平台风控、账号区域都有关系，同一款套餐不同批次开出来的 IP，结果可能完全不一样。
 
-把它当"顺带可能有"，不要当购买理由。真要靠它看片，开通后第一时间自己检测一遍，能用就留着，不能用就换 IP 或换线路，别等到续费才发现不好用。
+把它当「顺带可能有」，不要当购买理由。真要靠它看片，开通后第一时间自己检测一遍，能用就留着，不能用就换 IP 或换线路，别等到续费才发现不好用。
 
 ## 适合谁，不适合谁
 
@@ -116,17 +116,12 @@ acck.io 的套餐按流量型口径计算，具体统计方式建议下单页确
 
 要香港国际出口看这档；要日本出口看 JPSB；要美国 9929 低价入门看洛杉矶那档；要台湾区域 IP 看 TWLite。香港这条线里，如果大陆三网是核心需求，换 HKCM 系列。
 
-## 小结
+## 相关阅读
 
-9.99 元买香港 1Gbps、1000G 月流量、双栈 IP，这个价格在香港机里确实低。代价也很清楚，5 GB 盘、1 GB 内存、国际线路不做大陆优化。
-
-移动用户拿来跑海外访问、港区服务或轻量节点，性价比站得住。电信联通用户、或者需要大磁盘和大陆优化的，这档不合适，省下这 9.99 去看别的线路更实在。
-
-站内相关的几篇可以接着看：[acck.io 香港 NHK 与 HKCM 线路对比](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐/)、[acck.io 日本 JPSB 推荐](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐/)、[acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐/)、[acck.io 台湾 TWLite 系列](https://obvps.com/posts/acck-io台湾vps-twlite系列推荐/)。
-
-## 购买入口
-
-- [acck.io 注册入口](https://acck.io/register?aff_code=ea428d86-959e-4efc-8888-8a7eeab51e52)
+- [acck.io 香港 NHK 与 HKCM 线路对比](https://obvps.com/posts/acck-io香港vps-nhk与hkcm线路推荐)
+- [acck.io 日本 JPSB 推荐](https://obvps.com/posts/acck-io日本vps-jpsb多运营商互联推荐)
+- [acck.io 洛杉矶 LAX9929-MINI](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
+- [acck.io 台湾 TWLite 系列](https://obvps.com/posts/acck-io台湾vps-twlite系列推荐)
 
 ## 选购说明
 

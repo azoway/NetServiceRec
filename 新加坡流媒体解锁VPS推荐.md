@@ -1,57 +1,50 @@
 # 2025新加坡流媒体解锁VPS推荐指南 | Singapore VPS Guide 2025
 
-> 围绕「2025新加坡流媒体解锁VPS推荐指南 | Singapore VPS Guide 2025」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+Akile 新加坡 SGLite 系列 VPS 月付 ¥24.99 起，标配 1000 Mbps 带宽与 IPv4 + IPv6 双栈网络，配合内置 DNS 可解锁 Netflix、Disney+、YouTube Premium、日本 Abema TV、DMM 以及访问 ChatGPT。两档套餐均按月统计流量，超额后自动限速至共享 10 Mbps 不断连，适合作为东南亚落地节点或跨区流媒体出口。
 
-## 🎯 产品亮点
+## 套餐对比与选型建议
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+两款套餐同为 1 核 1024 MB 内存与 1000 Mbps 端口，核心差异在磁盘空间与月流量：`SGLite-Mini` 月付 ¥24.99，适合单人轻度看剧，但 5 GB SSD 装完系统后剩余空间不多，不适合堆放容器与大体积日志；`SGLite-Starter` 每月多花 ¥18.75，磁盘扩至 10 GB SSD、月流量翻三倍到 3000 GB，多人共用或高频看 4K 视频更划算。
 
-- 🎬 支持 Netflix、Disney+ 等主流流媒体
-- 🎮 支持 Abema、DMM 等日本流媒体
-- 🤖 支持 ChatGPT 访问
-- 📺 支持 YouTube Premium
-- ⚡ 高速稳定的网络连接
-- 🔒 安全可靠的解锁服务
+### 1. SGLite-Mini 轻量版
 
-## 💻 精选套餐
-
-### 🏆 个人推荐套餐
-
-#### 1️⃣ SGLite-Mini 轻量版
 ```properties
 配置详情：
-📌 处理器：1核心 CPU
-📌 内存容量：1024 MB
-📌 存储空间：5 GB SSD
-📌 网络带宽：1000 Mbps
-📌 月流量：1000 GB
-📌 超额策略：限速共享 10 Mbps
-📌 网络配置：IPv4 + IPv6
-📌 重置费用：¥19.99
+处理器：1核心 CPU
+内存容量：1024 MB
+存储空间：5 GB SSD
+网络带宽：1000 Mbps
+月流量：1000 GB
+超额策略：限速共享 10 Mbps
+网络配置：IPv4 + IPv6
+重置费用：¥19.99
 
-💰 月付价格：¥24.99
+月付价格：¥24.99
 ```
-[🚀 快速订购](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=892&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-#### 2️⃣ SGLite-Starter 标准版
+[订购 SGLite-Mini](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=892&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+
+### 2. SGLite-Starter 标准版
+
 ```properties
 配置详情：
-📌 处理器：1核心 CPU
-📌 内存容量：1024 MB
-📌 存储空间：10 GB SSD
-📌 网络带宽：1000 Mbps
-📌 月流量：3000 GB
-📌 超额策略：限速共享 10 Mbps
-📌 网络配置：IPv4 + IPv6
-📌 重置费用：¥36.00
+处理器：1核心 CPU
+内存容量：1024 MB
+存储空间：10 GB SSD
+网络带宽：1000 Mbps
+月流量：3000 GB
+超额策略：限速共享 10 Mbps
+网络配置：IPv4 + IPv6
+重置费用：¥36.00
 
-💰 月付价格：¥43.74
+月付价格：¥43.74
 ```
-[🚀 快速订购](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=887&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-## ⚙️ 解锁配置指南
+[订购 SGLite-Starter](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=887&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-### 🌐 全球 DNS 服务器列表
+## 解锁 DNS 配置指南
+
+### 全球 DNS 服务器列表
 
 | 地区   | DNS 服务器    | 适用服务 |
 |--------|--------------|----------|
@@ -64,98 +57,67 @@
 | 英国    | 154.83.83.89 | Netflix/Disney+ |
 | 德国    | 154.83.83.90 | Netflix/Disney+ |
 
-### 📝 配置步骤
+### 配置与检测步骤
 
-1. DNS 配置（推荐使用默认 DNS）：
+1. 先备份系统原有的 `/etc/resolv.conf`，写入全球默认解锁 DNS `154.83.83.83`（需要指定日本 Abema/DMM 或其他分区的，再按上表切换对应地区 DNS）：
+
 ```bash
 cp /etc/resolv.conf /etc/resolv.conf.bak && echo "nameserver 154.83.83.83" > /etc/resolv.conf
 ```
 
-2. 解锁测试：
+2. 运行区域限制检测脚本验证当前流媒体解锁状态：
+
 ```bash
 bash <(curl -L -s https://github.com/1-stream/RegionRestrictionCheck/raw/main/check.sh) -M 4
 ```
 
-## 🔍 使用提示
-
-### ⭐️ 最佳实践
-- 建议使用默认 DNS 开始测试
-- 根据需要解锁的具体服务选择对应地区 DNS
-- 定期进行解锁测试确保服务正常
-
-### ⚠️ 注意事项
-- 测试结果仅供参考，以实际解锁效果为准
-- 更换 DNS 前请备份原有配置
-- 不同地区 DNS 可能影响访问速度
-- 建议定期检查服务状态
-
-## 🎮 支持的流媒体服务
-
-### 📺 视频流媒体
-- Netflix（网飞）
-- Disney+（迪士尼）
-- YouTube Premium
-- Abema TV
-- DMM
-
-### 🤖 其他服务
-- ChatGPT
-- 更多服务持续添加中...
+跨区切换其他地区的解锁 DNS 会将对应流媒体流量路由至目标地区中转节点，拉流延迟和吞吐会随跨区距离变化；各平台 IP 风控策略也会不定期调整，开通新机或改完 DNS 后建议跑一次检测脚本并打开客户端实测确认。
 
 ---
 
 ## Singapore VPS Guide 2025 (English)
 
-> Professional Singapore VPS service with streaming media unblocking capabilities 🌟
+Akile SGLite Singapore VPS plans provide 1000 Mbps port speed, dual-stack IPv4 + IPv6 networking, and built-in DNS unlocking for Netflix, Disney+, YouTube Premium, Abema TV, DMM, and ChatGPT. Both plans throttle to shared 10 Mbps after monthly traffic runs out and support paid traffic resets.
 
-## 🎯 Key Features
+### Recommended Plans
 
-- 🎬 Support for Netflix, Disney+ and other major streaming platforms
-- 🎮 Support for Japanese streaming services like Abema and DMM
-- 🤖 ChatGPT access support
-- 📺 YouTube Premium support
-- ⚡ High-speed and stable network connection
-- 🔒 Secure and reliable unblocking service
+#### 1. SGLite-Mini Light Version
 
-## 💻 Premium Plans
-
-### 🏆 Recommended Plans
-
-#### 1️⃣ SGLite-Mini Light Version
 ```properties
 Specifications:
-📌 CPU: 1 Core
-📌 RAM: 1024 MB
-📌 Storage: 5 GB SSD
-📌 Bandwidth: 1000 Mbps
-📌 Monthly Traffic: 1000 GB
-📌 Excess Policy: Shared 10 Mbps
-📌 Network: IPv4 + IPv6
-📌 Reset Fee: $2.99
+CPU: 1 Core
+RAM: 1024 MB
+Storage: 5 GB SSD
+Bandwidth: 1000 Mbps
+Monthly Traffic: 1000 GB
+Excess Policy: Shared 10 Mbps
+Network: IPv4 + IPv6
+Reset Fee: $2.99
 
-💰 Monthly Price: $3.99
+Monthly Price: $3.99
 ```
-[🚀 Quick Order](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=892&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-#### 2️⃣ SGLite-Starter Standard Version
+[Order SGLite-Mini](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=892&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+
+#### 2. SGLite-Starter Standard Version
+
 ```properties
 Specifications:
-📌 CPU: 1 Core
-📌 RAM: 1024 MB
-📌 Storage: 10 GB SSD
-📌 Bandwidth: 1000 Mbps
-📌 Monthly Traffic: 3000 GB
-📌 Excess Policy: Shared 10 Mbps
-📌 Network: IPv4 + IPv6
-📌 Reset Fee: $5.99
+CPU: 1 Core
+RAM: 1024 MB
+Storage: 10 GB SSD
+Bandwidth: 1000 Mbps
+Monthly Traffic: 3000 GB
+Excess Policy: Shared 10 Mbps
+Network: IPv4 + IPv6
+Reset Fee: $5.99
 
-💰 Monthly Price: $7.29
+Monthly Price: $7.29
 ```
-[🚀 Quick Order](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=887&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-## ⚙️ Unblocking Configuration Guide
+[Order SGLite-Starter](https://akile.ai/shop/server?type=traffic&areaId=7&nodeId=18&planId=887&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-### 🌐 Global DNS Server List
+### Unblocking DNS Configuration
 
 | Region | DNS Server | Services |
 |--------|------------|----------|
@@ -168,48 +130,21 @@ Specifications:
 | UK | 154.83.83.89 | Netflix/Disney+ |
 | Germany | 154.83.83.90 | Netflix/Disney+ |
 
-### 📝 Configuration Steps
+1. Back up `/etc/resolv.conf` and apply the default unlocking DNS:
 
-1. DNS Configuration (Recommended to use default DNS):
 ```bash
 cp /etc/resolv.conf /etc/resolv.conf.bak && echo "nameserver 154.83.83.83" > /etc/resolv.conf
 ```
 
-2. Unblocking Test:
+2. Run the region restriction check script after activation or DNS changes, as streaming platform IP policies fluctuate over time:
+
 ```bash
 bash <(curl -L -s https://github.com/1-stream/RegionRestrictionCheck/raw/main/check.sh) -M 4
 ```
 
-## 🔍 Usage Tips
+## 选购说明
 
-### ⭐️ Best Practices
-- Start with default DNS for testing
-- Choose region-specific DNS based on your streaming needs
-- Regular testing to ensure service availability
-
-### ⚠️ Important Notes
-- Test results are for reference only
-- Backup original configuration before changing DNS
-- Different region DNS may affect access speed
-- Regular service status monitoring recommended
-
-## 🎮 Supported Streaming Services
-
-### 📺 Video Streaming
-- Netflix
-- Disney+
-- YouTube Premium
-- Abema TV
-- DMM
-
-### 🤖 Other Services
-- ChatGPT
-- More services coming soon...
-
-## 📌 选购说明
-
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
+套餐价格、流量规则与库存可能随商家活动变动，请以官网实时页面为准。
 
 ## 相关阅读
 

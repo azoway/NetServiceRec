@@ -1,125 +1,94 @@
 # AkileCloud SOCKS5代理服务推荐
 
-> 围绕「AkileCloud SOCKS5代理服务推荐」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+AkileCloud 面向旗下常规 VPS 用户免费提供多地区 SOCKS5 代理节点，覆盖香港、日本、韩国、台湾、新加坡、美国、英国、德国 8 个地区的随机 IPv6 出口，以及日本 SoftBank、日本 KDDI 和台湾 HINET 特定运营商线路。适合需要给现有 AkileCloud 机器补充特定地区出口或运营商路由的用户；动态 IP 及 NAT 机型无法接入。
 
 #AkileCloud #SOCKS5 #代理服务
 
-## 产品特色
+## 适用范围与使用限制
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
-- 🌍 全球多地区SOCKS5代理服务
-- 🚀 高速稳定的代理连接
-- ⚡ 支持IPv6和特定运营商线路
-- 🔒 安全可靠的代理服务
-- 💰 免费提供给AkileCloud用户
+这组 SOCKS5 节点不是对外公开的公共代理，接入前必须看清三条硬限制：
 
-## 服务说明
-- 以下SOCKS5服务仅支持AKILECLOUD产品使用
-- 不包含动态IP及NAT产品
-- RANDOMIPV6仅支持访问IPv6网站
-- 提供全球多个地区的代理节点
-- 支持特定运营商线路（如SoftBank、KDDI、HINET等）
+- 仅支持 AKILECLOUD 旗下常规独立 IP VPS 调用，动态 IP 机型与 NAT 机型均不包含在支持范围内。
+- 标注为 RANDOMIPV6 的 8 个地区节点仅支持访问目标为 IPv6 的网站，不支持纯 IPv4 站点连接。
+- 日本 SoftBank、日本 KDDI 与台湾 HINET 三个特定运营商节点端口号互不相同（分别为 58888、59999 和 588），填配置时注意核对端口。
 
-## SOCKS5服务列表
+## SOCKS5 节点列表
 
-### IPv6随机IP服务（RANDOMIPV6）
-> ⚠️ 注意：RANDOMIPV6仅支持访问IPv6网站
+### IPv6 随机 IP 服务（RANDOMIPV6）
+
+> 注意：RANDOMIPV6 仅支持访问 IPv6 网站，不支持 IPv4 网站。
 
 #### 香港节点
-```
+```text
 socks://akilecloud:akilecloud@45.8.186.151:58888
 ```
 
 #### 日本节点
-```
+```text
 socks://akilecloud:akilecloud@203.10.99.23:58888
 ```
 
 #### 韩国节点
-```
+```text
 socks://akilecloud:akilecloud@141.11.131.253:58888
 ```
 
 #### 台湾节点
-```
+```text
 socks://akilecloud:akilecloud@45.207.158.22:58888
 ```
 
 #### 新加坡节点
-```
+```text
 socks://akilecloud:akilecloud@104.192.92.63:58888
 ```
 
 #### 美国节点
-```
+```text
 socks://akilecloud:akilecloud@154.83.90.2:58888
 ```
 
 #### 英国节点
-```
+```text
 socks://akilecloud:akilecloud@212.135.39.2:58888
 ```
 
 #### 德国节点
-```
+```text
 socks://akilecloud:akilecloud@45.196.222.2:58888
 ```
 
 ### 特定运营商线路服务
 
-#### 日本SoftBank线路
-```
+#### 日本 SoftBank 线路
+```text
 socks://akilecloud:akilecloud@141.11.131.205:58888
 ```
 
-#### 日本KDDI线路
-```
+#### 日本 KDDI 线路
+```text
 socks://akilecloud:akilecloud@141.11.131.205:59999
 ```
 
-#### 台湾HINET线路
-```
+#### 台湾 HINET 线路
+```text
 socks://akilecloud:akilecloud@45.207.158.220:588
 ```
 
-## 使用方法
+## 客户端配置方法
 
-### 在代理软件中配置
-1. 打开您的代理软件（如Clash、V2Ray、Shadowsocks等）
-2. 选择SOCKS5代理类型
-3. 输入对应的服务器地址、端口、用户名和密码
-4. 保存配置并启用代理
+在支持上游链式代理的工具（如 Clash、V2Ray、Shadowsocks 等）部署在 AkileCloud VPS 上时，将出站协议设为 SOCKS5 并填入对应节点参数即可：
 
-### 配置示例
-- **服务器地址**：根据选择的节点填写（如：45.8.186.151）
-- **端口**：根据节点填写（如：58888）
-- **用户名**：akilecloud
-- **密码**：akilecloud
-- **代理类型**：SOCKS5
+1. 在代理程序的出站（Outbound）配置中选择 SOCKS5 协议类型。
+2. 填入所选节点的服务器地址与端口（例如香港节点为 `45.8.186.151`、端口 `58888`）。
+3. 用户名与密码统一填写 `akilecloud`。
+4. 保存配置重载服务，按目标站点是双栈还是纯 IPv6 验证连通性，并定期检查上游节点在线状态。
 
-## 产品优势
-1. 全球多地区节点，满足不同需求
-2. 支持IPv6和特定运营商线路
-3. 高速稳定的代理连接
-4. 免费提供给AkileCloud用户
-5. 简单易用的配置方式
-6. 适合需要特定地区IP的应用场景
+## 官方购买入口
 
-## 注意事项
-- ⚠️ 以下SOCKS5服务仅支持AKILECLOUD产品使用
-- ⚠️ 不包含动态IP及NAT产品
-- ⚠️ RANDOMIPV6仅支持访问IPv6网站，不支持IPv4网站
-- 需要先购买AkileCloud的VPS产品才能使用
-- 建议根据实际需求选择合适的节点
-- 请遵守当地法律法规，合理使用代理服务
-- 建议定期检查代理连接状态
+尚未持有符合条件的 AkileCloud 独立 IP 机器，可前往官方页面注册选购：
 
-## 相关产品
-如需购买AkileCloud VPS产品，请访问：
-
-[访问AkileCloud官网](https://akile.ai/register?aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-
-[访问AkileCloud商店](https://akile.ai/register?aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+[访问 AkileCloud 官网与商店](https://akile.ai/register?aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
 ## 相关阅读
 

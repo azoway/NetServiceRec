@@ -1,64 +1,45 @@
 # 使用nftables配置VPS仅允许Cloudflare IP访问Web端口的完整指南
 
-> 这篇文章围绕「使用nftables配置VPS仅允许Cloudflare IP访问Web端口的完整指南」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
-
-## 简介
-
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
-在当今的网络安全环境中，保护您的VPS服务器免受恶意攻击至关重要。本文将详细介绍如何使用nftables防火墙规则，仅允许来自Cloudflare的IP地址访问您的Web服务端口，从而显著提升服务器的安全性。
+网站接入 Cloudflare CDN 后，如果源站 VPS 的 80 和 443 端口仍然对全网放行，扫描器拿到源站真实 IP 就能绕过 CDN 防护直接打向 Web 服务。利用 nftables 加载 Cloudflare 官方 IPv4 地址段，只放行来自 Cloudflare 节点的 Web 流量并保留 SSH 22 端口正常登录，可以从防火墙层拦截绕过 CDN 的直接访问。
 
 ## 前提条件
-- 运行Linux的VPS服务器（如Ubuntu、Debian等）
-- root或sudo权限
-- 基本的命令行操作知识
-- 已经配置了Cloudflare作为您的CDN服务
+
+- 运行 Linux 的 VPS 服务器（如 Ubuntu、Debian 等）
+- 具备 root 或 sudo 权限，熟悉基本命令行操作
+- 域名已接入 Cloudflare CDN 并开启代理（橙色云朵）
 
 ## 快速部署方法
 
 ### 1. 安装必要组件
-首先需要安装curl和nftables：
+
+先更新软件源并安装 `curl` 与 `nftables`：
+
 ```bash
 apt update && apt install curl nftables -y
 ```
 
 ### 2. 部署防火墙规则
-运行以下命令来部署预配置的nftables规则：
+
+执行预置脚本自动拉取 Cloudflare IPv4 列表并写入 `nftables` 规则：
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/azoway/across/main/nftables/nft-cloudflare.sh)
 ```
 
-## 配置说明
-默认配置包含以下特性：
-- ✅ 允许任意IP访问SSH端口（默认22端口）
-- ✅ 仅允许Cloudflare的IPv4地址访问Web端口（默认80和443端口）
-- ✅ 限制ICMP（ping）请求速率，防止DoS攻击
-- ✅ 自动加载最新的Cloudflare IP地址列表
+## 默认规则说明与自定义
 
-## 自定义配置
-如需自定义配置，您可以：
-1. 访问[nftables cloudflare脚本](https://github.com/azoway/across/blob/main/nftables/nft-cloudflare.sh)
-2. 根据需求修改以下内容：
-   - 允许访问的特定IP地址
-   - 自定义端口规则
-   - 调整访问限制策略
+脚本执行后默认按以下策略放行和限流：
 
-## 重要参考
-- Cloudflare IP地址范围官方列表：https://www.cloudflare.com/ips/
-- 本配置仅包含IPv4地址，如需IPv6支持请相应修改规则
+- 允许任意 IP 访问 SSH 端口（默认 22 端口）
+- 仅允许 Cloudflare 的 IPv4 地址段访问 Web 端口（默认 80 和 443 端口）
+- 限制 ICMP（ping）请求速率，缓解基础 DoS 洪泛冲击
+- 自动拉取并加载最新的 Cloudflare 官方 IPv4 地址列表
 
-## 故障排除
-如果遇到问题，请检查：
-1. nftables服务状态
-2. 防火墙规则是否正确加载
-3. 确保您的服务器可以访问Cloudflare的IP列表
+如果源站改过 SSH 端口、跑了非标 Web 端口，或者需要额外放行自用监控机器的固定 IP，不要直接跑默认脚本覆盖。可以先查看 [nftables Cloudflare 脚本源码](https://github.com/azoway/across/blob/main/nftables/nft-cloudflare.sh) 下载到本地，核对 [Cloudflare 官方 IP 地址列表](https://www.cloudflare.com/ips/) 后按需修改端口与白名单规则；默认脚本仅包含 IPv4 地址段，源站启用了 IPv6 回源的还需补齐 Cloudflare IPv6 网段规则。
 
-## 安全提示
-- 定期更新您的防火墙规则
-- 监控服务器访问日志
-- 保持系统和软件包更新
+## 故障排查与维护注意事项
 
-## 结语
-通过以上配置，您的服务器将只接受来自Cloudflare的Web流量，显著提升安全性。建议定期检查和更新规则，确保持续的安全保护。
+规则部署后若网站打不开或连不上机器，先检查 `nftables` 服务运行状态与当前规则集是否正常加载，再确认 VPS 本机能否正常拉取 Cloudflare 的 IP 列表地址。由于 Cloudflare 偶尔会增减边缘节点网段，日常运维中建议定期更新防火墙里的 IP 集合、关注源站 Web 访问日志，并保持系统与软件包更新。
 
 ## 相关阅读
 

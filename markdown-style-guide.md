@@ -1,10 +1,8 @@
 # Markdown Style Guide
 
-> 这篇文章围绕「Markdown Style Guide」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
+This guide demonstrates the standard Markdown syntax elements supported on this site, including section headings, paragraphs, images, blockquotes, tables, code blocks, lists, and inline HTML tags.
 
 ## Headings
-
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
 
 The following HTML `<h1>`—`<h6>` elements represent six levels of section headings. `<h1>` is the highest section level while `<h6>` is the lowest.
 

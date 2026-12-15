@@ -1,14 +1,10 @@
 # ReachProbeApi 项目简介与使用指南
 
-> 这篇文章围绕「ReachProbeApi 项目简介与使用指南」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
+ReachProbeApi 是一个基于 Python 的轻量级 HTTP API 服务，默认监听 0.0.0.0:8899，用于对指定域名、IPv4 或 IPv6 地址与端口发起 TCP 可达性探测。服务内置 DNS 解析、私网与回环 IP 策略过滤、进程内限流及超时预算控制，适合集成到运维探活与自动化网络自检流程。
 
 ## 项目是什么
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
-
-**ReachProbeApi** 是一个轻量级的 HTTP API 服务，用于对指定**域名或 IP** 与**端口**做 **TCP 可达性探测**。服务会按需解析 DNS，对解析出的地址做 IP 策略校验，再发起 TCP 连接尝试，并返回是否可达、尝试次数、耗时等信息。
-
-适合场景包括：运维探活、网络连通性自检、脚本里快速判断「某主机某端口是否能连上」等，而不需要自己写套接字与超时逻辑。
+在自动化脚本或监控任务里判断「某主机某端口是否能连上」时，直接调用 **ReachProbeApi** 的 HTTP 接口即可拿到结构化探测结果，不必在业务侧重复编写套接字连接、DNS 解析与超时重试逻辑。每次请求会按需解析目标域名，先做目标地址策略校验，再执行多轮有界 TCP 连接尝试，并返回可达状态、连接成功次数与总耗时。
 
 ---
 
@@ -96,7 +92,7 @@ pm2 start main.py --interpreter python3 --name reachprobeapi
 }
 ```
 
-字段含义一目了然：`reachable` 表示是否至少有一次 TCP 连接成功；`attempts` / `successful_connects` 反映多轮探测结果；`duration_ms` 为本次请求侧耗时。
+`reachable` 表示是否至少有一次 TCP 连接成功；`attempts` / `successful_connects` 反映多轮探测结果；`duration_ms` 为本次请求侧耗时。
 
 ### `GET /healthz`
 
@@ -217,6 +213,10 @@ export PROBE_TIME_BUDGET_SEC=8
 
 ---
 
-## 小结
+## 项目仓库与相关阅读
 
-ReachProbeApi 把「域名/IP + 端口 → TCP 是否可达」封装成稳定、可配置的 HTTP 接口，适合集成到自动化运维或自建探活流程中。更多细节与更新以官方仓库 README 为准：[ReachProbeApi on GitHub](https://github.com/azoway/ReachProbeApi)。
+ReachProbeApi 把「域名/IP + 端口 → TCP 是否可达」封装成可配置的 HTTP 接口，源码、完整参数与后续更新见官方仓库 README：[ReachProbeApi on GitHub](https://github.com/azoway/ReachProbeApi)。
+
+- [VPS 常用一键测试脚本工具汇总集合](https://obvps.com/posts/vps常用一键测试脚本工具汇总集合)
+- [VPS 速度慢、线路差怎么办？从本机优化到 AKCDN IX/CCN 专线](https://obvps.com/posts/vps速度慢线路差怎么办如何提升)
+- [使用 nftables 配置 VPS 仅允许 Cloudflare IP 访问 Web 端口](https://obvps.com/posts/vps服务器配置nftables仅允许cloudflare的ip访问web端口)

@@ -1,112 +1,37 @@
 # AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐
 
-> 围绕「AkileCloud新春促销套餐：日本JPBase与新加坡SGBase流媒体解锁VPS推荐」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+AkileCloud 新春促销上线日本 JPBase 与新加坡 SGBase 两地流媒体解锁 VPS，月付 ¥35.00 起，统一给到 2000Mbps 端口带宽与 3000G 至 6000G 月流量，超额后限速共享 10Mbps 不断网，可用于 Netflix、Disney+、YouTube Premium 等平台解锁测试。适合需要日区或东南亚出口做观影及轻量中转的用户；全系硬盘均为 10GB，不适合大体积存储业务。
 
-## 为什么选择这次AkileCloud新春套餐？
+## 套餐参数与下单入口
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+| 套餐 | 节点 | CPU | 内存 | 硬盘 | 带宽 | 月流量 | 超额策略 | 流量重置 | IP 配置 | 价格 | 订购链接 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| JPBase-Lite | 日本 | 1核 | 1024M | 10GB | 2000Mbps | 3000G/月 | 限速共享10Mbps | ¥30.00 | IPv4 1个，IPv6 0个 | ¥35.00/月 | [立即购买 JPBase-Lite](https://akilecloud.com/shop/server?type=traffic&areaId=5&nodeId=7&planId=1026&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583) |
+| JPBase-Standard | 日本 | 1核 | 2048M | 10GB | 2000Mbps | 6000G/月 | 限速共享10Mbps | ¥60.00 | IPv4 1个，IPv6 0个 | ¥70.00/月 | [立即购买 JPBase-Standard](https://akilecloud.com/shop/server?type=traffic&areaId=5&nodeId=7&planId=1027&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583) |
+| SGBase-Lite | 新加坡 | 1核 | 1024M | 10GB | 2000Mbps | 3000G/月 | 限速共享10Mbps | ¥30.00 | IPv4 1个，IPv6 1个 | ¥35.00/月 | [立即购买 SGBase-Lite](https://akilecloud.com/shop/server?type=traffic&areaId=7&nodeId=20&planId=1024&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583) |
+| SGBase-Standard | 新加坡 | 1核 | 2048M | 10GB | 2000Mbps | 6000G/月 | 限速共享10Mbps | ¥60.00 | IPv4 1个，IPv6 1个 | ¥70.00/月 | [立即购买 SGBase-Standard](https://akilecloud.com/shop/server?type=traffic&areaId=7&nodeId=20&planId=1025&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583) |
 
-- 日本节点（JPBase）与新加坡节点（SGBase）可选，亚洲访问延迟更友好
-- 2000Mbps 带宽，月流量最高 6000G，适合高频使用场景
-- 超出流量后可共享 10Mbps，不会直接断网
-- 支持流媒体解锁，可用于 Netflix、Disney+、YouTube Premium 等服务测试
-- 新春活动价格友好，月付门槛低
+## 两地节点差异与档位取舍
 
-## 节点介绍
+JPBase 为日本机房线路，主要面向日区流媒体观看、日区业务测试以及东亚方向的低延迟连接，如果你主要看日区内容或者明确需要日本出口 IP，直接从 JPBase 选起即可，不过日本两款套餐均只给 IPv4 1 个、IPv6 为 0 个。SGBase 为新加坡机房线路，针对东南亚访问与国际互联做了兼顾，适合新加坡区流媒体解锁、跨境电商访问与海外轻量服务部署，且除 1 个 IPv4 外还多配了 1 个 IPv6，需要双栈环境优先选 SGBase。
 
-### JPBase（日本节点）
-
-JPBase 为日本机房线路，适合需要日本地区网络环境的用户。常见用途包括日区流媒体访问、日区业务测试、低延迟中转等。  
-如果你主要看日区内容或需要日本出口 IP，JPBase 是更直接的选择。
-
-### SGBase（新加坡节点）
-
-SGBase 为新加坡机房线路，面向东南亚访问优化更明显，兼顾国际连接质量。常见用途包括新加坡区流媒体解锁、跨境电商业务访问、海外服务部署等。  
-如果你更关注东南亚覆盖和综合稳定性，SGBase 更值得优先考虑。
-
-## 套餐详情与价格
-
-### JPBase-Lite（日本）
-
-- CPU：1核
-- 内存：1024M
-- 硬盘：10GB
-- 带宽：2000Mbps
-- 月流量：3000G/月
-- 超出策略：限速共享10Mbps
-- 流量重置：¥30.00
-- IP配置：IPv4 1个，IPv6 0个
-- 价格：¥35.00/月
-- 下单链接：[立即购买 JPBase-Lite](https://akilecloud.com/shop/server?type=traffic&areaId=5&nodeId=7&planId=1026&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-
-### JPBase-Standard（日本）
-
-- CPU：1核
-- 内存：2048M
-- 硬盘：10GB
-- 带宽：2000Mbps
-- 月流量：6000G/月
-- 超出策略：限速共享10Mbps
-- 流量重置：¥60.00
-- IP配置：IPv4 1个，IPv6 0个
-- 价格：¥70.00/月
-- 下单链接：[立即购买 JPBase-Standard](https://akilecloud.com/shop/server?type=traffic&areaId=5&nodeId=7&planId=1027&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-
-### SGBase-Lite（新加坡）
-
-- CPU：1核
-- 内存：1024M
-- 硬盘：10GB
-- 带宽：2000Mbps
-- 月流量：3000G/月
-- 超出策略：限速共享10Mbps
-- 流量重置：¥30.00
-- IP配置：IPv4 1个，IPv6 1个
-- 价格：¥35.00/月
-- 下单链接：[立即购买 SGBase-Lite](https://akilecloud.com/shop/server?type=traffic&areaId=7&nodeId=20&planId=1024&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-
-### SGBase-Standard（新加坡）
-
-- CPU：1核
-- 内存：2048M
-- 硬盘：10GB
-- 带宽：2000Mbps
-- 月流量：6000G/月
-- 超出策略：限速共享10Mbps
-- 流量重置：¥60.00
-- IP配置：IPv4 1个，IPv6 1个
-- 价格：¥70.00/月
-- 下单链接：[立即购买 SGBase-Standard](https://akilecloud.com/shop/server?type=traffic&areaId=7&nodeId=20&planId=1025&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-
-## 选购建议
-
-- 轻量使用（观影+基础应用）：优先 `JPBase-Lite` 或 `SGBase-Lite`
-- 高频使用（多设备/高流量）：优先 `JPBase-Standard` 或 `SGBase-Standard`
-- 需要 IPv6：建议选择 SGBase 系列
-- 主要日区内容访问：选择 JPBase 系列更匹配
+同地区内，Lite 入门档（价格 ¥35.00/月）给到内存 1024M、月流量 3000G/月，单次流量重置为 ¥30.00；往上升一档 Standard（价格 ¥70.00/月）则给到内存 2048M、月流量 6000G/月，流量重置为 ¥60.00。四款机器统一固定在 1 核 CPU、10GB 硬盘与 2000Mbps 带宽，超出流量后限速共享 10Mbps，日常个人观影和基础代理选 JPBase-Lite 或 SGBase-Lite 足够用，多设备合用或高频大吞吐再考虑 Standard；由于磁盘只有 10GB，不适合放重型面板、大型数据库或本地离线下载任务。
 
 ## 常见问题（FAQ）
 
-### 1）节点支持流媒体解锁吗？
+### 节点支持流媒体解锁吗？
 
-支持。JPBase 与 SGBase 均支持流媒体解锁，可用于主流平台访问测试，具体以实时检测结果为准。
+支持。JPBase 与 SGBase 均支持流媒体解锁，可用于 Netflix、Disney+、YouTube Premium 等主流平台访问测试，具体解锁片库随平台风控变化，开通后以实测为准。
 
-### 2）流量用完会怎样？
+### 流量用完会怎样？
 
-套餐流量超出后会限速到共享 10Mbps，不会直接停机；也可以按需购买流量重置。
+月流量用尽后不会停机断网，会自动降速到限速共享 10Mbps 直至下个账期；急需恢复 2000Mbps 端口速率可在后台按需购买流量重置。
 
-### 3）适合哪些用户？
+### JPBase 和 SGBase 都支持 IPv6 吗？
 
-适合需要日本/新加坡网络出口、流媒体解锁、跨境访问和轻量海外业务部署的用户。
-
----
+只有新加坡节点支持。SGBase-Lite 与 SGBase-Standard 均含 1 个 IPv4 和 1 个 IPv6，日本 JPBase 两款均为纯 IPv4 机型。
 
 *最后更新：2026年3月*
-
-## 📌 选购说明
-
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
 
 ## 相关阅读
 

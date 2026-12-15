@@ -1,18 +1,35 @@
 # gost下载安装配置vps进行端口转发中转加速
 
-> 这篇文章围绕「gost下载安装配置vps进行端口转发中转加速」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
+GOST 从 2.1 版本开始支持端口转发，可在 Linux 中转 VPS 上把指定监听端口的流量直接转发到远端落地服务器。本文整理手动拉取最新版二进制文件、测试 TCP 转发、编写 systemd 服务开机自启以及一键脚本部署的完整命令。
 
-GOST从2.1版本开始增加了对端口转发的支持
+## 手动下载安装与配置自启
 
-###### 获取最新版本gost下载地址：
-`URL="$(wget -qO- https://api.github.com/repos/ginuerzh/gost/releases/latest | grep -E "browser_download_url.*gost-linux-amd64" | cut -f4 -d\")"`
-###### 删除之前gost旧版:
-`rm -rf /usr/bin/gost`
-###### 下载最新版本gost并解压，下载成功赋予执行权限：
-`wget -O - $URL | gzip -d > /usr/bin/gost && chmod +x /usr/bin/gost`
-###### 运行gost，进行端口转发中转加速，比如将中转机的12345端口tcp转发到落地端的54321端口,假设落地VPS的IP是1.1.1.1：
-`/usr/bin/gost -L=tcp://:12345/1.1.1.1:54321`
-###### 创建gost.service文件：
+1. 获取最新版本 `gost` 下载地址：
+
+```bash
+URL="$(wget -qO- https://api.github.com/repos/ginuerzh/gost/releases/latest | grep -E "browser_download_url.*gost-linux-amd64" | cut -f4 -d\")"
+```
+
+2. 删除旧版二进制文件：
+
+```bash
+rm -rf /usr/bin/gost
+```
+
+3. 下载最新版本解压到 `/usr/bin/gost` 并赋予执行权限：
+
+```bash
+wget -O - $URL | gzip -d > /usr/bin/gost && chmod +x /usr/bin/gost
+```
+
+4. 前台试运行端口转发（例如将中转机的 `12345` 端口 TCP 流量转发到落地 VPS `1.1.1.1` 的 `54321` 端口）：
+
+```bash
+/usr/bin/gost -L=tcp://:12345/1.1.1.1:54321
+```
+
+5. 创建 `/etc/systemd/system/gost.service` 守护进程文件：
+
 ```bash
 cat <<EOF > /etc/systemd/system/gost.service
 [Unit]
@@ -25,18 +42,20 @@ User=root
 WantedBy=multi-user.target
 EOF
 ```
-###### 启用gost.service,使用systemctl配置gost开机自启：
-`systemctl enable gost.service && systemctl daemon-reload && systemctl restart gost.service && systemctl status gost`
-  
-#### 当然以上步骤可以直接使用一键脚本命令，之前的步骤都可以略过：
-`bash <(curl -s https://raw.githubusercontent.com/azoway/across/main/gost/gost.sh) -L=tcp://:12345/1.1.1.1:54321`
 
-## 📌 选购说明
+6. 启用 `gost.service` 开机自启并查看运行状态：
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+```bash
+systemctl enable gost.service && systemctl daemon-reload && systemctl restart gost.service && systemctl status gost
+```
 
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
+## 一键脚本快速部署
+
+不想分步手动配置时，可以直接在中转机执行一键脚本完成安装与转发规则写入，前面的手动步骤均可跳过：
+
+```bash
+bash <(curl -s https://raw.githubusercontent.com/azoway/across/main/gost/gost.sh) -L=tcp://:12345/1.1.1.1:54321
+```
 
 ## 相关阅读
 

@@ -1,12 +1,14 @@
 # DMIT 洛杉矶 CN2 GIA / 9929 与日本东京 VPS推荐
 
-DMIT 在美西和日本一直有面向大陆方向的 KVM 套餐，洛杉矶常见分 Pro（电信 CN2 GIA 为主的三网组合）和 EB（电联走 AS9929、移动侧 CMIN2 等），东京 Pro 则多标为 CTGNet 与 CN2 GIA 一类表述。近段 IPv4 和硬件成本压力下，部分机型曾下架或砍掉季付，这次补货的 LAX.AN4.Pro.TINY、LAX.AN4.EB.TINY 和 TYO.AS3.Pro.TINY 属于门槛较低、线路标注相对清楚的档位，适合先买来用，后面有更合适再迁。下文价格与库存以官网订单页为准；测速请用官方 Looking Glass，别只看白天一次 ping。
+DMIT 在美西和日本长期运营面向中国大陆优化的 KVM 套餐：洛杉矶分为电信 CN2 GIA 为主的 Pro 系列，以及电联走 AS9929、移动走 CMIN2 的 EB 系列；日本东京 Pro 则主打 CTGNet 与 CN2 GIA 组合。受 IPv4 和硬件成本上涨影响，部分低价款曾下架或取消季付，这次补货的 LAX.AN4.Pro.TINY、LAX.AN4.EB.TINY 和 TYO.AS3.Pro.TINY 属于门槛较低且线路标注清晰的入门档，买前建议用官方 Looking Glass 测晚高峰表现，别只看白天一次 ping。
 
-## DMIT 优化线路
+[DMIT 官网入口](https://www.dmit.io/aff.php?aff=11524)
 
-电信国际里 CN2 GIA（常对应 AS4809 一类路径）晚高峰往往比随机直连干净，丢包和抖动容易好看一些。联通侧 AS9929 常被称作精品网出口方向，联通用户命中概率高。CMIN2 则是移动国际里偏精品的表述，有的套餐 IPv4 和 IPv6 策略不一致，DMIT 这几款里 IPv6 单独标 CMIN2 的要看自己终端是否走 v6。东京 AS3 Pro 写的 CTGNet + CN2 GIA，本质还是「对大陆出口有挑选」的那类东京机，具体到你家宽带仍以实测为准。
+## DMIT 优化线路差异
 
-IP 紧张、硬件涨价是整个圈子都在喊的事，DMIT 也缩过在售型号和付款周期，部分套餐不再给季付只留月付或年付是常态。要的是大陆方向稳定、能接受单价，就按年付或月付锁一台；指着等历史低价再入手，短期内不现实。
+电信国际方向里，CN2 GIA（常见 AS4809 路径）晚高峰拥塞控制通常比普通公网直连稳，丢包和抖动更低；联通方向走 AS9929 精品网回程，北方和南方联通家宽命中率高；移动方向常见 CMIN2，不过部分套餐 IPv4 与 IPv6 路由策略不同，像这批洛杉矶机型 IPv6 单独标为 CMIN2，实际跑流量前要看终端走的是哪一栈。东京 AS3 Pro 标注三网 CTGNet + CN2 GIA，属于针对大陆方向优选过出口的日本节点，具体延迟仍取决于你所在省份和本地宽带。
+
+在 IP 资源涨价的大环境下，DMIT 精简了部分在售周期，入门特价款往往只保留年付或月付。刚需美西或日本回国优化线路，趁有货按月付或年付锁一台最稳妥。干等历史低价短期内不现实。
 
 ## 三款 TINY 对比表
 
@@ -16,42 +18,39 @@ IP 紧张、硬件涨价是整个圈子都在喊的事，DMIT 也缩过在售型
 | LAX.AN4.EB.TINY | 洛杉矶 EB | 电信、联通 9929；移动 CMIN2；IPv6 为 CMIN2 | 1C / 2G / 20G SSD | 1.5TB / 1Gbps | 88 USD/年 |
 | TYO.AS3.Pro.TINY | 东京 Pro | 三网 CTGNet CN2 GIA | 1C / 1G / 20G SSD | 500GB / 1Gbps | 21.9 USD/月 |
 
-EB 那台流量比同价 Pro TINY 多 500GB，联通用户可优先看 EB；电信老 CN2 GIA 党更常盯 Pro。东京这台只有 1G 内存、500G 流量，只适合轻代理或低负载，别当下载机。
+同为年付 88 美元，洛杉矶两款的取舍很直接。电信老用户看重三网 CN2 GIA 回程，优先盯 Pro.TINY；联通、移动宽带或者嫌 1TB 不够用，直接选多给 500GB 流量的 EB.TINY，同价位划算不少。东京 Pro.TINY 月付 21.9 美元，物理距离近、延迟下限更低，但硬件只有 1G 内存、500G 流量，跑轻量代理或 SSH 跳板够用，当下载机很快见底。
 
 ### LAX.AN4.Pro.TINY
 
-洛杉矶，三网 CN2 GIA，IPv6 标 CMIN2。1 核 2G，20G SSD，1TB 流量，端口 1Gbps，年付 88 美元。
+洛杉矶 Pro 机房，IPv4 三网回程走 CN2 GIA，IPv6 走 CMIN2；硬件给到 1 核 2G、20G SSD，月流量 1TB、端口 1Gbps，年付 88 美元。2G 内存放轻量博客、面板或自用代理都有余量，适合把电信晚高峰稳定性放在首位的场景。
 
-Looking Glass：https://lg.dmit.sh/?server=lax-pro
+Looking Glass：`https://lg.dmit.sh/?server=lax-pro`
 
 [购买 LAX.AN4.Pro.TINY](https://www.dmit.io/aff.php?aff=11524&pid=237)
 
 ### LAX.AN4.EB.TINY
 
-洛杉矶，电信/联通 9929，移动 CMIN2，IPv6 同标 CMIN2。1 核 2G，20G SSD，1.5TB 流量，1Gbps，年付 88 美元。
+洛杉矶 EB 机房，电信与联通走 AS9929、移动走 CMIN2，IPv6 同样走 CMIN2；配置同为 1 核 2G、20G SSD、流量 1Gbps 端口下给到 1.5TB，年付 88 美元。在同价位多拿一半高速流量，适合联通家宽、移动双栈环境或多人合用分摊流量的用户。
 
-Looking Glass：https://lg.dmit.sh/?server=lax-eb
+Looking Glass：`https://lg.dmit.sh/?server=lax-eb`
 
 [购买 LAX.AN4.EB.TINY](https://www.dmit.io/aff.php?aff=11524&pid=245)
 
 ### TYO.AS3.Pro.TINY
 
-东京，三网 CTGNet CN2 GIA。1 核 1G，20G SSD，500GB 流量，1Gbps，月付 21.9 美元。
+日本东京 Pro 机房，三网 CTGNet CN2 GIA 优化；1 核 1G 内存、20G SSD、500GB 月流量、1Gbps 端口，月付 21.9 美元。适合对延迟敏感的低流量业务先月付试水，跑多容器或大体积拉取前要算好 1G 内存和 500GB 流量上限。
 
-Looking Glass：https://lg.dmit.sh/?server=tyo-pro
+Looking Glass：`https://lg.dmit.sh/?server=tyo-pro`
 
 [购买 TYO.AS3.Pro.TINY](https://www.dmit.io/aff.php?aff=11524&pid=138)
 
 ## Looking Glass 怎么用才有参考价值
 
-先选和自己手机卡或家里宽带同一运营商的测速文件，晚上八九点再跑一轮。LG 只能证明机房到你当前网络的大致质量，流媒体解锁、游戏 UDP 之类还得本机实装再试。
-
----
-
-下单前核对官网显示的库存、条款和计费周期。
+打开对应机房的 Looking Glass 后，挑和自己手机卡或家宽同一运营商的目标 IP 跑路由追踪，并在晚上八九点高峰期测一次测速文件下载。LG 只能反映机房到你当前宽带的回程走向与吞吐，流媒体解锁和游戏 UDP 转发仍需开机部署后实测；付款前顺手核对购物车里的实时库存与计费周期即可。
 
 ## 相关阅读
 
 - [DMIT LAX AS3 全系列补货：Pro、Eyeball、Tier 1 洛杉矶 VPS 怎么选](https://obvps.com/posts/dmit-lax-as3-pro-quanxilie-buhuo)
+- [DMIT 洛杉矶 PRO & T1 套餐补货](https://obvps.com/posts/dmit洛杉矶pro-t1套餐补货)
 - [acck.io 美国洛杉矶 VPS 推荐：LAX9929-MINI 月付 19.99 元，1000G 流量入门套餐](https://obvps.com/posts/acck-io美国洛杉矶vps-lax9929-mini推荐)
 - [acck.io 美国洛杉矶 VPS 推荐：LAX PRO-ONE 月付 ¥16.99，三网双程优化 CN2 GIA，下单送 We Emby 会员](https://obvps.com/posts/acck-io美国洛杉矶vps-lax-pro-one三网优化emby联动推荐)

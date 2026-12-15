@@ -1,21 +1,15 @@
 # 台湾桃园VPS推荐 - HINET动态地址 | 2025年最新配置指南
 
-> 围绕「台湾桃园VPS推荐 - HINET动态地址 | 2025年最新配置指南」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+Akile 台湾桃园 HINET 动态地址 VPS 提供 NAT 共享端口年付（¥149.99/年起）与 Dynamic 独立 IP 月付（¥289.99/月起）两类方案，全系 200M 带宽，支持巴哈姆特动画疯等台湾本地原生流媒体解锁。NAT 方案共享 IPv4 并分配 10 个转发端口，由运营商每 1~3 天自动轮换公网 IP；Dynamic 方案给独立动态 IP 并分配动态 IPv6，支持通过内网 API 接口随时主动更换 IP。
 
-## 🎯 产品亮点
+## NAT 与 Dynamic 怎么选
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+预算控制在百元级年付、主要自用看动画疯等台区流媒体且不需要建站标准端口的，直接看 NAT 年付档：其中 `TYHinet-Starter-NAT` 比 `Mini-NAT` 每年只贵 ¥40，硬盘从偏紧的 6 GB 扩到 18 GB，月流量也从 1000G 翻倍到 2000G，容错空间大很多。若业务要求独享全端口 IPv4、动态 IPv6 双栈，或者遇到风控需要随时调接口秒换公网 IP，则必须上月付的 `Dynamic` 系列。
 
-- 🌐 台湾桃园HINET动态地址，支持API主动更换IP
-- 🎬 原生流媒体解锁（动画疯等）
-- 🔄 NAT方案共享10个NAT端口
-- 🌍 Dynamic方案支持独立IP和动态IPv6
-- 📊 灵活的流量计费方案
-- 🛠️ 支持IPv4/IPv6双栈（Dynamic方案）
-
-## 💻 套餐与配置
+## 套餐与配置
 
 ### TYHinet-Mini-NAT（入门级）
+
 CPU 1核 ｜ 内存 1024 M
 硬盘 6 GB ｜ 带宽 200M
 1000G/月 ｜ 超出限速共享10Mbps
@@ -23,8 +17,10 @@ CPU 1核 ｜ 内存 1024 M
 IPv4 1个 ｜ IPv6 0个
 ¥149.99/年
 
-- 下单链接：[查看套餐详情](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=980&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+- 下单链接：[查看 TYHinet-Mini-NAT 套餐详情](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=980&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+
 ### TYHinet-Starter-NAT（标准级）
+
 CPU 1核 ｜ 内存 1024 M
 硬盘 18 GB ｜ 带宽 200M
 2000G/月 ｜ 超出限速共享10Mbps
@@ -32,8 +28,10 @@ CPU 1核 ｜ 内存 1024 M
 IPv4 1个 ｜ IPv6 0个
 ¥189.99/年
 
-- 下单链接：[获取最新价格](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=981&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+- 下单链接：[查看 TYHinet-Starter-NAT 套餐详情](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=981&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+
 ### TYHinet-Mini-Dynamic（进阶级）
+
 CPU 2核 ｜ 内存 2048 M
 硬盘 30 GB ｜ 带宽 200M
 10000G/月 ｜ 超出限速共享10Mbps
@@ -41,8 +39,10 @@ CPU 2核 ｜ 内存 2048 M
 IPv4 1个 ｜ IPv6 0个
 ¥289.99/月
 
-- 下单链接：[查看实时库存](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=982&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+- 下单链接：[查看 TYHinet-Mini-Dynamic 实时库存](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=982&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
+
 ### TYHinet-Starter-Dynamic（专业级）
+
 CPU 4核 ｜ 内存 4096 M
 硬盘 40 GB ｜ 带宽 200M
 20000G/月 ｜ 超出限速共享10Mbps
@@ -50,26 +50,28 @@ CPU 4核 ｜ 内存 4096 M
 IPv4 1个 ｜ IPv6 0个
 ¥329.99/月
 
-- 下单链接：[前往活动页](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=983&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
-## 🔍 使用建议
+- 下单链接：[查看 TYHinet-Starter-Dynamic 套餐详情](https://akile.ai/shop/server?type=traffic&areaId=6&nodeId=31&planId=983&aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-1. 根据实际需求选择合适的配置（NAT或Dynamic方案）
-2. Dynamic方案支持API主动更换IP
-3. 建议使用推荐的DNS服务器以获得最佳体验
-4. 定期检查服务器状态和流量使用情况
-5. 如需重置流量，请提前规划
+## 动态 IP 更换机制与系统优化
 
-## 📊 性能优化指南
+HINET 家宽动态池默认由运营商每 1~3 天自动重拨更换一次公网 IP。购买 `Dynamic` 独立 IP 方案的用户，若遇到当前 IP 段被特定流媒体限流，可在机器内执行下面命令调用内网 API 主动更换 IP（NAT 共享方案不支持主动调接口换 IP）：
 
-### 系统优化
-1. 启用BBR加速
+```bash
+curl -4 http://10.10.8.10/ip/change.php
+```
+
+新机开通后可顺手开启内核 BBR 与基础 TCP 队列参数优化，提升跨境长连接吞吐稳定性：
+
+### 1. 启用 BBR 加速
+
 ```bash
 echo "net.core.default_qdisc=fq" >> /etc/sysctl.conf
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.conf
 sysctl -p
 ```
 
-2. TCP优化
+### 2. TCP 参数优化
+
 ```bash
 cat >> /etc/sysctl.conf << EOF
 net.ipv4.tcp_fastopen = 3
@@ -84,20 +86,9 @@ EOF
 sysctl -p
 ```
 
-## 📝 使用须知
+## 选购说明
 
-- Dynamic方案支持API主动更换IP，命令：`curl -4 http://10.10.8.10/ip/change.php`
-- 动态IP地址为运营商默认1-3天自动更换
-- NAT方案共享10个NAT端口
-- Dynamic方案为独立IP，可使用API主动更换IP，独立IP分配动态IPv6
-- 建议定期备份重要数据
-- 请遵守当地法律法规
-- 建议使用强密码保护服务器
-
-## 📌 选购说明
-
-- 套餐与价格可能随商家活动调整，请以下单页实时信息为准。
-- 本文仅做信息整理与经验分享，请按自身需求理性选购。
+套餐价格、端口规则与库存可能随商家活动变动，请以官网实时页面为准。
 
 ## 相关阅读
 

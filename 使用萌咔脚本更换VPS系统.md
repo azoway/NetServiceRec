@@ -1,51 +1,51 @@
 # 萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)
 
-> 这篇文章围绕「萌咖脚本VPS一键重装系统教程 2025版 (Debian/Ubuntu/CentOS 全系统支持)」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
+当 VPS 控制面板没有提供所需的 Linux 发行版镜像，或者想绕开商家预装组件直接换成纯净版 Debian、Ubuntu、CentOS 时，可以在 SSH 中运行 MoeClub（萌咖）InstallNET.sh 网络重装脚本。脚本支持 32/64 位系统选择、自定义 root 密码、切换阿里云/腾讯云/网易 163 等国内外镜像源，也能在无 DHCP 环境下手动指定静态 IP、网关与子网掩码。
 
-## 功能特点
+## 适用环境与准备事项
 
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+该脚本兼容 KVM、XEN、VMware 等主流虚拟化架构及大多数常见 VPS 商家，支持 DHCP 自动配网与静态 IP 写入；部分 OpenVZ 架构因共享母机内核不支持网络重装。
 
-- ✨ 支持 Debian、Ubuntu、CentOS 等主流 Linux 发行版
-- 🚀 一键快速重装，无需进入控制面板
-- 🔧 支持自定义 root 密码和网络配置
-- 🌐 内置国内外主流镜像源
-- 💡 支持 32/64 位系统选择
-- 🛡️ 支持自定义 IP、网关、子网掩码
-
-## 使用场景
-
-- 🔄 需要更换 VPS 操作系统版本
-- 🎯 控制面板不支持特定系统版本
-- ⚡ 需要快速重装系统
-- 🔒 需要更安全的系统配置
-- 📦 需要使用特定软件包源
+由于一键 DD/网络重装会格式化整个系统盘，执行命令前务必先备份机器上的业务数据与关键配置文件，并提前记录好当前网卡的 IP 地址、默认网关与子网掩码，以防无 DHCP 的母机重装后失联。
 
 ## 重装命令
 
+注意将下方示例命令中的 `'MyPassword123..'` 替换为你自己的强密码后再执行。
+
 ### 1. 海外服务器通用版本
+
+海外机房默认直接拉取官方源重装 Debian 12 64 位系统：
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh) -d 12 -v 64 -p 'MyPassword123..' -a
 ```
 
 ### 2. 国内服务器推荐版本
 
+国内云服务器直连海外默认源速度较慢，建议通过 `--mirror` 参数指定就近国内镜像源。
+
 #### 2.1 阿里云源（推荐国内阿里云服务器使用）
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh) -d 12 -v 64 -p 'MyPassword123..' -a --mirror 'http://mirrors.aliyun.com/debian/'
 ```
 
 #### 2.2 腾讯云源（推荐国内腾讯云服务器使用）
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh) -d 12 -v 64 -p 'MyPassword123..' -a --mirror 'http://mirrors.cloud.tencent.com/debian/'
 ```
 
-#### 2.3 网易163源（推荐国内其他服务器使用）
+#### 2.3 网易 163 源（推荐国内其他服务器使用）
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh) -d 12 -v 64 -p 'MyPassword123..' -a --mirror 'http://mirrors.163.com/debian/'
 ```
 
 ### 3. 高级配置（自定义网络设置）
+
+母机未开启 DHCP 或采用静态路由分配时，需手动追加 IP、网关与子网掩码参数：
+
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh) -d 12 -v 64 -p 'MyPassword123..' -a --mirror 'http://mirrors.163.com/debian/' --ip-addr 192.168.1.34 --ip-gate 192.168.1.1 --ip-mask 255.255.255.0
 ```
@@ -57,7 +57,7 @@ bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/
 | `-d` | 指定系统版本 | `-d 12` 安装 Debian 12 |
 | `-u` | 指定 Ubuntu 版本 | `-u 20.04` 安装 Ubuntu 20.04 |
 | `-c` | 指定 CentOS 版本 | `-c 7` 安装 CentOS 7 |
-| `-v` | 系统位数 | `-v 64` 使用64位系统 |
+| `-v` | 系统位数 | `-v 64` 使用 64 位系统 |
 | `-p` | root 密码 | `-p 'MyPassword123..'` |
 | `-a` | 自动安装模式 | `-a` |
 | `--mirror` | 指定镜像源 | `--mirror 'http://mirrors.aliyun.com/debian/'` |
@@ -67,48 +67,27 @@ bash <(curl -s https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/
 
 ## 常见问题解决
 
-### 1. 网络配置问题
-如果遇到 interfaces 错误，请依次执行：
+### 1. 网络配置 interfaces 报错
+
+运行脚本前如果系统报 `interfaces` 相关依赖错误，先重装 `ifupdown` 组件再执行脚本：
+
 ```bash
 sudo apt-get update
 sudo apt-get autoremove --purge ifupdown
 sudo apt-get install ifupdown
 ```
 
-### 2. 脚本下载失败
-如果遇到脚本下载失败，可以尝试：
+### 2. 脚本拉取或证书校验失败
+
+部分精简镜像缺少 CA 证书或 `curl` 管道执行失败时，改用 `wget` 跳过证书校验下载到本地再运行：
+
 ```bash
 wget --no-check-certificate -qO InstallNET.sh 'https://raw.githubusercontent.com/MoeClub/Note/refs/heads/master/InstallNET.sh' && bash InstallNET.sh -d 12 -v 64 -p 'MyPassword123..' -a
 ```
 
-## 安全建议
+## 安装后安全加固建议
 
-1. 🔐 密码设置
-   - 使用至少12位的强密码
-   - 包含大小写字母、数字和特殊字符
-   - 避免使用常见词组和个人信息
-
-2. 🛡️ 安装后操作
-   - 立即修改默认 root 密码
-   - 更新系统至最新版本
-   - 配置防火墙规则
-   - 禁用不需要的服务
-
-3. 💾 数据安全
-   - 执行重装前备份重要数据
-   - 记录当前系统配置信息
-   - 保存重要的系统文件
-
-## 兼容性说明
-
-- ✅ 支持大部分主流 VPS 提供商
-- ✅ 支持 KVM、XEN、VMware 等虚拟化平台
-- ✅ 支持 DHCP 和静态 IP 配置
-- ⚠️ 部分 OpenVZ 架构可能不支持
-
-## 更新日志
-
-- 2025
+脚本回车后机器会自动重启进入自动安装流程，通常等待数分钟至十余分钟即可用新密码重新连上 SSH。首次登录后，若安装时用了临时简单密码，应立即改为至少 12 位、同时包含大小写字母、数字与特殊符号的强密码，随后更新系统软件包、配置防火墙放行策略并停用无用常驻服务。
 
 ## 相关阅读
 
