@@ -604,3 +604,7 @@ That order keeps troubleshooting manageable and gives you a clean path from firs
 - Package availability, UI fields, prices, stock, verification rules, and promo availability may change at any time.
 - Always verify current details on the official project pages before purchase or production deployment.
 - This guide is for technical workflow reference only. You are responsible for using it in compliance with applicable platform rules and local laws.
+
+## 相关阅读
+
+- [FlowPilot token pool guide 2026: GPT, Codex free registration](https://obvps.com/posts/flowpilot-token-pool-guide-2026-gpt-codex-free-registration)

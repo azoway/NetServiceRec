@@ -1,35 +1,33 @@
 # AKDNS - Free Global Streaming Media Unblock DNS Service
 
-> 围绕「AKDNS - Free Global Streaming Media Unblock DNS Service」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+AKDNS is a free global streaming media unblock DNS service built on an AnyCast architecture. It is currently in beta testing, gives each whitelisted IP a 100TB traffic allowance, and offers DNS servers in Hong Kong, Japan, Taiwan, Singapore, the United States, the United Kingdom and Germany for unlocking Netflix, Disney+, HBO Max, Hulu and other streaming platforms. Your public IP must be added to the whitelist before use.
 
-## 🌟 Service Introduction
-
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+## Service Introduction
 
 AKDNS is a powerful AnyCast global public DNS service designed to unlock streaming media platforms. It provides high-quality unblocking services for Netflix, Disney+, HBO Max, Hulu, and other streaming platforms. Currently in beta testing, it offers generous traffic allowance and an extended free usage period.
 
 ### Key Benefits
-- ✨ Completely Free: 100TB traffic allowance per IP
-- 🌍 Global Coverage: DNS servers across multiple regions
-- 🎬 Multi-Platform Support: Unlocks Netflix, Disney+, and more
-- ⏱️ Long-term Validity: Free service until ～
+- Completely Free: 100TB traffic allowance per IP
+- Global Coverage: DNS servers across multiple regions
+- Multi-Platform Support: Unlocks Netflix, Disney+, and more
+- Long-term Validity: Free service until ～
 
-## 📝 Registration
+## Registration
 
 Visit the official registration page: [AKDNS Registration](https://akile.ai/register?aff_code=a1e2817f-c626-4f0b-b7ba-afce0951a583)
 
-## 💻 DNS Server List
+## DNS Server List
 
 ### Global DNS Servers
-- 🇭🇰 Hong Kong: 154.83.83.184
-- 🇯🇵 Japan: 154.83.83.185
-- 🇹🇼 Taiwan: 154.83.83.186
-- 🇸🇬 Singapore: 154.83.83.187
-- 🇺🇸 United States: 154.83.83.188
-- 🇬🇧 United Kingdom: 154.83.83.189
-- 🇩🇪 Germany: 154.83.83.190
+- Hong Kong: 154.83.83.184
+- Japan: 154.83.83.185
+- Taiwan: 154.83.83.186
+- Singapore: 154.83.83.187
+- United States: 154.83.83.188
+- United Kingdom: 154.83.83.189
+- Germany: 154.83.83.190
 
-## 🔧 DNS Setup Guide
+## DNS Setup Guide
 
 ### Windows Setup
 1. Open Control Panel > Network and Internet > Network and Sharing Center
@@ -64,7 +62,7 @@ Visit the official registration page: [AKDNS Registration](https://akile.ai/regi
 6. Enter the DNS server address in the DNS field
 7. Tap "Save"
 
-## 📊 User Dashboard Information
+## User Dashboard Information
 
 Current Example User Info:
 - Whitelisted IP: 45.18.113.48
@@ -72,13 +70,13 @@ Current Example User Info:
 - Maximum Available Traffic: 100TB
 - Service Expiration: March 31, 2025 23:59:59
 
-## ❗Important Notes
+## Important Notes
 1. Ensure your IP is added to the whitelist before use
 2. Regularly monitor your traffic usage
 3. DNS server location may affect access speed; choose the nearest server
 4. If unblocking issues occur, try switching to a different regional DNS
 
-## 🆘 FAQ
+## FAQ
 1. DNS Connection Issues?
    - Verify IP is whitelisted
    - Confirm DNS address is entered correctly
@@ -97,3 +95,4 @@ Current Example User Info:
 ## 相关阅读
 
 - [AKDNS - 免费全球流媒体解锁DNS服务](https://obvps.com/posts/akdns免费的流媒体解锁服务)
+- [免费的DNS流媒体解锁服务](https://obvps.com/posts/免费的dns流媒体解锁服务)

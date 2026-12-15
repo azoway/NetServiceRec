@@ -1,12 +1,8 @@
 # deepseek注册使用和本地跑deepseek模型r1
 
-> 围绕「deepseek注册使用和本地跑deepseek模型r1」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+deepseek 注册使用和本地跑 deepseek 模型 r1 分两部分：一是在 DeepSeek 官网注册账号并在线使用，注册需要手机号时可以用接码平台的号码辅助注册；二是用 Ollama 在本地部署 DeepSeek-R1 模型，实测已在 MAC M3 上成功运行 7b 模型。
 
----
-
-## **一、注册并在线使用 DeepSeek**
-
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+## 注册并在线使用 DeepSeek
 
 1. **访问官网**：
    - 打开 DeepSeek 官方网站：[https://www.deepseek.com/](https://www.deepseek.com/)。
@@ -15,14 +11,11 @@
    - 点击页面上的“注册”或“Sign Up”按钮
    - 输入您的手机号，设置密码，按照提示完成注册流程 . 
    - 如果需要中国的手机号可以使用接码平台的号码进行辅助注册，以下是注册渠道 
-   - If you need a Chinese phone number, you can use a SMS activation platform number for assisted. registration. Below are the registration channels:
    - [中国版接码平台快速注册deepseek直达地址](https://www.qc86.shop/login?inviterCode=300138)
    - [国际版接码平台快速注册deepseek直达地址](https://hero-sms.com/?ref=509318)
-   - [Quick Registration Link for the China Version of SMS Activation Platform - Direct Access to DeepSeek](https://www.qc86.shop/login?inviterCode=300138)
-   - [Quick Registration Link for the International Version of SMS Activation Platform - Direct Access to DeepSeek](https://hero-sms.com/?ref=509318)
 ---
 
-## **二、本地部署 DeepSeek 模型**
+## 本地部署 DeepSeek 模型
 
 如果您希望在本地运行 DeepSeek 模型，以下是详细的步骤：
 
@@ -33,14 +26,14 @@
 
 2. **下载 DeepSeek 模型**：
    - 在终端或命令行中，使用 Ollama 下载 DeepSeek-R1 模型：
-     ```
+     ```bash
      ollama pull deepseek-r1
      ```
    - 等待模型下载完成。
 
 3. **运行模型**：
    - 在终端中输入以下命令启动模型：
-     ```
+     ```bash
      ollama run deepseek-r1
      ```
    - 模型启动后，您可以在终端中与之交互，输入您的问题，模型会生成相应的回答。
@@ -62,3 +55,4 @@
 ## 相关阅读
 
 - [DeepSeek Registration and Local Model Deployment Guide](https://obvps.com/posts/deepseek-registration-and-local-deployment-r1)
+- [中国接码平台推荐：白鲸，海外华人专用的短信验证码平台](https://obvps.com/posts/中国接码平台推荐白鲸)

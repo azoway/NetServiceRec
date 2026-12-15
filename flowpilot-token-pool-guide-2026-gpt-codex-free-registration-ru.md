@@ -260,3 +260,7 @@ FlowPilot закрывает браузерную часть. Sub2API, CPA, SUB2
 Начните с одного аккаунта и одной полной цепочки. Когда она работает, масштабируйте осторожно.
 
 Статья основана на публичном README FlowPilot, официальном tutorial index и материалах GitHub проекта за 2026 год. Возможности FlowPilot, правила OpenAI / ChatGPT / Codex, цены и наличие номеров HeroSMS могут меняться, поэтому перед использованием проверяйте официальные страницы и условия сервисов.
+
+## 相关阅读
+
+- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot)

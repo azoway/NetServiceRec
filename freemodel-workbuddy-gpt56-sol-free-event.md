@@ -2,7 +2,7 @@
 
 如果你在用 WorkBuddy，又想低成本试 `gpt-5.6-sol`，FreeModel 这次限时活动可以直接上手。活动重点不是再介绍一个聊天网页，而是把 FreeModel 的 `work` 接口接到 WorkBuddy 自定义模型里，用 `gpt-5.6-sol` 跑真实对话和编程任务。
 
-按当前提供的信息，注册后完成首次 `15` 元充值即可参与。接口地址、模型名和 API Key 都写得很明确，配置大约 3 分钟。活动是否仍开放、免费额度和充值门槛以 FreeModel 实时页面为准。
+注册后完成首次 `15` 元充值即可参与。接口地址、模型名和 API Key 都写得很明确，配置大约 3 分钟。活动是否仍开放、免费额度和充值门槛以 FreeModel 实时页面为准。
 
 注册入口：[FreeModel 注册入口](https://agentrouter.org/register?aff=Vnpm)
 
@@ -168,7 +168,7 @@ API Key: 你在 FreeModel 创建的密钥
 
 ### 这次活动是完全免费吗？
 
-按当前提供的信息，活动内容是 WorkBuddy 配置 `gpt-5.6-sol` 免费使用，但需要注册后完成首次 `15` 元充值。免费范围、持续时间和后续计费以 FreeModel 实时页面为准。
+活动内容是 WorkBuddy 配置 `gpt-5.6-sol` 免费使用，但需要注册后完成首次 `15` 元充值。免费范围、持续时间和后续计费以 FreeModel 实时页面为准。
 
 ### 接口地址应该填哪一个？
 
@@ -184,7 +184,7 @@ WorkBuddy 这次活动填 `https://work.freemodel.dev/v1/chat/completions`。不
 
 ### 首次 15 元充值后还能退吗？
 
-公开素材没有给出退款细则。付款前以 FreeModel 充值页、服务条款和客服说明为准。
+目前没有公开的退款细则。付款前以 FreeModel 充值页、服务条款和客服说明为准。
 
 ### 这个活动适合长期主力使用吗？
 

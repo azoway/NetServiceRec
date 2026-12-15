@@ -1,8 +1,6 @@
 # 解决KVM构架的NAT型VPS在Debian系统下IPV6连接问题
 
-> 这篇文章围绕「解决KVM构架的NAT型VPS在Debian系统下IPV6连接问题」整理了可直接落地的步骤，适合按顺序操作并逐项验证结果。
-
-但是OB在使用过程中发现用商家的Debian模板装好的系统IPv6不能使用。由于NAT型的低廉VPS无技术支持，只好自己想办法解决问题了。经过多次尝试后，OB终于在对比其它商家NAT型VPS的网络配置文件，修改`/etc/network/interfaces`文件后重启系统，成功启用IPv6，以下是修改前后的文件内容，以供参考：  
+OB在使用过程中发现用商家的Debian模板装好的系统IPv6不能使用。由于NAT型的低廉VPS无技术支持，只好自己想办法解决问题了。经过多次尝试后，OB终于在对比其它商家NAT型VPS的网络配置文件，修改`/etc/network/interfaces`文件后重启系统，成功启用IPv6，以下是修改前后的文件内容，以供参考：  
   
 #### 修改前，执行命令：`cat /etc/network/interfaces`
 ```bash

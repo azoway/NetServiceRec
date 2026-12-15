@@ -1,12 +1,8 @@
 # DeepSeek Registration and Local Model Deployment Guide
 
-> 围绕「DeepSeek Registration and Local Model Deployment Guide」，本文保留关键参数与套餐要点，并补充选购时容易忽略的细节。
+This DeepSeek registration and local model deployment guide has two parts: registering an account on the DeepSeek official website to use it online, with SMS activation platform numbers as an option when a Chinese phone number is needed, and deploying the DeepSeek-R1 model locally with Ollama. DeepSeek r1 7b has been deployed and run locally on a MAC M3.
 
----
-
-## **I. Register and Use DeepSeek Online**
-
-以下信息为公开套餐与经验整理，具体价格和库存请以下单页实时展示为准。
+## Register and Use DeepSeek Online
 
 1. **Visit the Official Website**:
    - Open the DeepSeek official website: [https://www.deepseek.com/](https://www.deepseek.com/)
@@ -20,7 +16,7 @@
 
 ---
 
-## **II. Local DeepSeek Model Deployment**
+## Local DeepSeek Model Deployment
 
 If you want to run the DeepSeek model locally, here are the detailed steps:
 
@@ -31,14 +27,14 @@ If you want to run the DeepSeek model locally, here are the detailed steps:
 
 2. **Download DeepSeek Model**:
    - In your terminal or command line, use Ollama to download the DeepSeek-R1 model:
-     ```
+     ```bash
      ollama pull deepseek-r1
      ```
    - Wait for the model download to complete
 
 3. **Run the Model**:
    - Enter the following command in your terminal to start the model:
-     ```
+     ```bash
      ollama run deepseek-r1
      ```
    - Once the model starts, you can interact with it in the terminal by entering your questions, and the model will generate corresponding responses
@@ -60,3 +56,4 @@ Successfully tested and deployed DeepSeek r1 7b model locally on MAC M3, achievi
 ## 相关阅读
 
 - [deepseek注册使用和本地跑deepseek模型r1](https://obvps.com/posts/deepseek注册使用和本地跑deepseek模型r1)
+- [HeroSMS Review 2026: AI SMS Verification, AI Registration & SMS-Activate Code](https://obvps.com/posts/herosms-sms-activation-platform-review)

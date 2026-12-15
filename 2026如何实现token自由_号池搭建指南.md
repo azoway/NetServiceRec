@@ -256,3 +256,7 @@ FlowPilot 适合处理浏览器侧的注册和授权动作。Sub2API、CPA、SUB
 如果你要从零开始，建议先做一条最小链路：一个网关、一个邮箱、一个 HeroSMS 号码、一个账号、一次 OAuth 回写。跑通以后，再考虑账号池规模。
 
 本文基于 2026 年公开项目 README、FlowPilot 官方教程目录和 GitHub 项目资料整理。FlowPilot、OpenAI、ChatGPT、Codex、HeroSMS 的功能、价格、库存和平台规则可能随时变化，实际操作请以官方页面和服务条款为准。
+
+## 相关阅读
+
+- [自建 API 中转站完整搭建指南：Sub2API + FlowPilot + Codex接码](https://obvps.com/posts/自建api中转站完整搭建指南-sub2api-flowpilot)

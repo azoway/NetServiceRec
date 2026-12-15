@@ -260,3 +260,7 @@ FlowPilot is useful because it reduces browser-side repetitive work. Sub2API, CP
 Start with one account and one complete path. Once that works, scale carefully.
 
 This article is based on public FlowPilot README, official tutorial index and GitHub project materials available in 2026. Platform rules, prices, phone number stock and FlowPilot features can change, so always check the official pages and terms before using the setup.
+
+## 相关阅读
+
+- [Self-hosted API relay guide: Sub2API + FlowPilot](https://obvps.com/posts/self-hosted-api-relay-guide-sub2api-flowpilot)
